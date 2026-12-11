@@ -203,7 +203,7 @@ claims_more=[
 # ------------------------------------------------------------------ 4
 ENRICH_1["traiter-une-parodontite-les-quatre-etapes"] = dict(
 seo_title="Traiter une parodontite en 4 étapes",
-meta="Contrôle de la plaque, surfaçage, traitement des sites résistants, soins de soutien : les quatre étapes recommandées par l'EFP pour traiter la parodontite.",
+meta="Contrôle de la plaque, débridement, traitement des sites résistants, soins de soutien : les quatre étapes recommandées par l'EFP pour traiter la parodontite.",
 figs={
 "etape3": verdict_table([
  ("Répéter l'instrumentation des sites qui n'ont pas répondu", "cas", "Une des options possibles."),
@@ -214,7 +214,7 @@ figs={
 ], "Étape 3 : ce que précisent les recommandations pour les sites qui n'ont pas répondu au traitement.", head=("Pratique", "Position"), label="Étape 3 : les options"),
 "methode": flow([
  ("Maîtriser la plaque et les facteurs de risque", "Pour tous les patients : hygiène efficace, retrait professionnel de la plaque et du tartre au-dessus de la gencive, aide à l'arrêt du tabac, contrôle du diabète."),
- ("Traiter sous la gencive", "Surfaçage : retrait de la plaque et du tartre situés sous la gencive. Réévaluation à la fin de l'étape."),
+ ("Traiter sous la gencive", "Débridement : retrait du biofilm et du tartre situés sous la gencive, en respectant la racine. Réévaluation à la fin de l'étape."),
  ("Traiter les sites qui n'ont pas répondu", "Nouvelle instrumentation ou chirurgie, selon la situation de chaque site."),
  ("Soins de soutien", "Visites régulières, espacées de 3 à 12 mois selon le profil de risque, pour éviter la récidive."),
 ], "Les quatre étapes de la recommandation européenne de 2020 pour les parodontites de stades I à III.", label="Les quatre étapes du traitement"),
@@ -227,7 +227,7 @@ more=[
 gloss=[
  ("Recommandation de niveau S3", "Recommandation élaborée à partir de revues systématiques de la littérature et d'un consensus formalisé d'experts, selon la méthode GRADE."),
  ("Poche parodontale", "Espace qui se creuse entre la dent et la gencive quand les tissus de soutien sont atteints."),
- ("Instrumentation sous-gingivale (surfaçage)", "Retrait de la plaque et du tartre situés sous la gencive, avec éventuellement une partie du cément de la racine."),
+ ("Instrumentation sous-gingivale (débridement, surfaçage)", "Retrait du biofilm et du tartre situés sous la gencive. L'approche actuelle, le débridement, préserve le cément de la racine ; le surfaçage classique le retirait."),
  ("Furcation", "Zone située entre les racines d'une molaire. Son atteinte n'est pas, à elle seule, une indication d'extraction."),
  ("Chirurgie régénérative", "Chirurgie qui vise à reconstituer une partie des tissus de soutien perdus."),
 ],
@@ -259,17 +259,17 @@ claims_more=[
 
 # ------------------------------------------------------------------ 5
 ENRICH_1["le-surfacage-radiculaire-recommandations-europeennes"] = dict(
-seo_title="Surfaçage radiculaire : recommandations",
-meta="Surfaçage radiculaire : en quoi consiste-t-il, quels compléments sont recommandés ou non (lasers, antibiotiques, probiotiques) selon l'EFP et la HAS.",
+seo_title="Surfaçage et débridement parodontal",
+meta="Du surfaçage au débridement parodontal : retirer le biofilm en respectant la racine (ultrasons, aéropolissage), et ce que recommandent l'EFP et la HAS.",
 figs={
 "recommande": flow([
- ("Le geste", "Retrait de la plaque et du tartre sous la gencive, à la main, aux ultrasons ou en combinant les deux."),
+ ("Le geste", "Retrait du biofilm et du tartre sous la gencive en respectant la racine, aux ultrasons, à la main, ou en combinant les deux."),
  ("Le rythme", "Par quadrant ou toute la bouche en 24 heures : les deux approches sont possibles."),
  ("L'hygiène à chaque étape", "Mêmes conseils à toutes les étapes, avec un engagement du patient."),
  ("La réévaluation", "À la fin de l'étape, on vérifie si les objectifs sont atteints."),
-], "Le surfaçage dans la recommandation européenne de 2020.", label="Le surfaçage en quatre points"),
+], "L'instrumentation sous la gencive dans la recommandation européenne de 2020.", label="Le geste en quatre points"),
 "complements": verdict_table([
- ("Instrumentation sous-gingivale (surfaçage)", "oui", "Recommandation forte, pour réduire les poches, l'inflammation et le nombre de sites atteints."),
+ ("Instrumentation sous-gingivale (débridement, surfaçage)", "oui", "Recommandation forte, pour réduire les poches, l'inflammation et le nombre de sites atteints."),
  ("Instruments manuels, soniques, ultrasoniques ou combinaison", "oui", ""),
  ("Traitement par quadrant ou bouche entière en 24 heures", "sug", "Les deux approches sont possibles."),
  ("Lasers et thérapie photodynamique en complément", "nsug", ""),
@@ -278,7 +278,7 @@ figs={
  ("Probiotiques", "nsug", ""),
  ("Gels de statines ou de metformine ; bisphosphonates, anti-inflammatoires ou oméga-3 utilisés pour traiter la parodontite", "non", ""),
  ("Chlorhexidine en bain de bouche, pour une durée limitée", "ouv", ""),
-], "Surfaçage et compléments : synthèse des recommandations européennes de 2020, complétées par la HAS de 2026.", head=("Pratique", "Position"), label="Surfaçage et compléments"),
+], "Instrumentation sous la gencive et compléments : synthèse des recommandations européennes de 2020, complétées par la HAS de 2026.", head=("Pratique", "Position"), label="Surfaçage et compléments"),
 },
 more=[
 ("antibiotique", "Faut-il un antibiotique pour un surfaçage ?",
@@ -286,7 +286,10 @@ more=[
 ],
 gloss=[
  ("Détartrage", "Retrait professionnel de la plaque et du tartre au-dessus de la gencive (première étape du traitement)."),
- ("Surfaçage radiculaire", "Instrumentation sous la gencive qui retire plaque et tartre sur la racine, avec éventuellement une partie du cément."),
+ ("Surfaçage radiculaire", "Terme historique : instrumentation sous la gencive qui retirait plaque et tartre en lissant la racine, souvent avec une partie du cément."),
+ ("Débridement parodontal", "Approche actuelle : retrait du biofilm et du tartre sous la gencive en préservant le cément, le plus souvent aux ultrasons, complétés par l'aéropolissage et des instruments manuels ciblés."),
+ ("Aéropolissage", "Jet d'air, d'eau et de poudre peu abrasive (glycine ou érythritol) qui retire le biofilm sur les dents et les racines."),
+ ("Biofilm", "Plaque bactérienne organisée qui adhère aux dents et aux racines ; c'est elle qui entretient l'inflammation."),
  ("Cément", "Fine couche qui recouvre la racine de la dent."),
  ("Thérapie photodynamique", "Technique associant une substance sensibilisante et une lumière, proposée en complément. Elle n'est pas suggérée par les recommandations de 2020."),
  ("Recommandation forte, suggérée, non suggérée", "Niveaux utilisés par les recommandations : forte (à faire), suggérée (peut être proposée), non suggérée (les preuves disponibles ne montrent pas de bénéfice suffisant ; cela ne veut pas dire que c'est dangereux)."),
@@ -299,7 +302,11 @@ ask=[
 ],
 faq=[
  ("En quoi consiste un surfaçage radiculaire ?",
-  "C'est le geste central du traitement non chirurgical de la parodontite : il retire la plaque et le tartre situés sous la gencive, avec un éventuel retrait d'une partie du cément de la racine."),
+  "C'est le geste central du traitement non chirurgical de la parodontite : il retire la plaque et le tartre situés sous la gencive. Le terme vient d'une époque où l'on lissait la racine en retirant le cément ; on parle aujourd'hui plutôt de débridement parodontal."),
+ ("Quelle différence entre surfaçage et débridement parodontal ?",
+  "Le surfaçage classique cherchait à rendre la racine lisse en retirant le cément. Le débridement vise à retirer le biofilm et le tartre en préservant le cément, le plus souvent aux ultrasons et à l'aéropolissage, avec des instruments manuels utilisés de façon ciblée. Les études ont montré que retirer le cément n'est pas nécessaire à la guérison."),
+ ("L'aéropolissage est-il recommandé ?",
+  "La recommandation européenne de 2020 ne se prononce pas à son sujet. Les revues d'essais en font un complément possible pour retirer le biofilm, sans supériorité démontrée sur la profondeur des poches par rapport aux autres méthodes."),
  ("Surfaçage et détartrage, est-ce la même chose ?",
   "Non. Le retrait professionnel de la plaque et du tartre au-dessus de la gencive relève de la première étape du traitement. Le surfaçage agit sous la gencive, à l'étape suivante."),
  ("Le surfaçage se fait-il à la main ou aux ultrasons ?",

@@ -96,6 +96,14 @@ REFS = {
         "Haute Autorité de santé (HAS). Prise en charge implanto-prothétique de l’édentement. Évaluation des "
         "technologies de santé, avis du Collège du 17 octobre 2024, mise en ligne le 6 novembre 2024.",
         "https://www.has-sante.fr/jcms/p_3356489/fr/prise-en-charge-implanto-prothetique", "OK"),
+    "NYMAN_1988": (
+        "Nyman S, Westfelt E, Sarhed G, Karring T. Role of \u201cdiseased\u201d root cementum in healing following treatment of periodontal disease. "
+        "A clinical study. <em>J Clin Periodontol</em>. 1988;15(7):464-468. doi:10.1111/j.1600-051x.1988.tb01601.x",
+        "https://doi.org/10.1111/j.1600-051x.1988.tb01601.x", "OK (résumé lu ; texte complet non ouvert)"),
+    "ONISOR_2022": (
+        "Onisor F, Mester A, Mancini L, Voina-Tonea A. Effectiveness and clinical performance of erythritol air-polishing in non-surgical periodontal therapy: "
+        "a systematic review of randomized clinical trials. <em>Medicina (Kaunas)</em>. 2022;58(7):866. doi:10.3390/medicina58070866",
+        "https://doi.org/10.3390/medicina58070866", "OK (texte intégral lu sur PMC)"),
     "AMELI_AGENESIES": (
         "Assurance Maladie (ameli). Agénésies dentaires multiples (enfant, adulte) : soins et prothèses dentaires pris en charge.",
         "https://www.ameli.fr/assure/remboursements/rembourse/soins-protheses-dentaires-optique-audition/consultations-soins-protheses-dentaires/agenesies-dentaires-multiples-enfant-adulte", "OK (page lue le 31 octobre 2026 ; à relire à la date de publication)"),

@@ -212,8 +212,8 @@ sections=[
 <li>l'aide à l'arrêt du tabac ;</li>
 <li>le contrôle du diabète.</li>
 </ul>'''),
-("etape2","Étape 2 : le surfaçage sous la gencive",
-'''<p>L'objectif est de réduire ou d'éliminer la plaque et le tartre situés sous la gencive, avec un éventuel retrait d'une partie du cément de la racine. Cette étape est recommandée pour réduire la profondeur des poches (l'espace qui se creuse entre la dent et la gencive), l'inflammation et le nombre de sites atteints. Elle est détaillée dans l'article « Le surfaçage radiculaire : ce que recommande la Fédération européenne de parodontologie ».</p>
+("etape2","Étape 2 : le traitement sous la gencive (débridement)",
+'''<p>L'objectif est de réduire ou d'éliminer la plaque et le tartre situés sous la gencive, avec un éventuel retrait d'une partie du cément de la racine. Ce geste a longtemps été appelé surfaçage, parce qu'on cherchait à lisser la racine en retirant le cément. L'approche actuelle, le débridement parodontal, retire le biofilm et le tartre en préservant le cément, le plus souvent aux ultrasons et à l'aéropolissage, car les études ont montré que retirer le cément n'est pas nécessaire à la guérison. Cette étape est recommandée pour réduire la profondeur des poches (l'espace qui se creuse entre la dent et la gencive), l'inflammation et le nombre de sites atteints. Elle est détaillée dans l'article « Du surfaçage au débridement parodontal : ce que recommande la Fédération européenne de parodontologie ».</p>
 <p>À la fin de cette étape, une réévaluation a lieu. L'objectif fixé est l'absence de poche de 5 mm ou plus avec saignement, et l'absence de poche de 6 mm ou plus. Si ces critères sont atteints, le patient passe aux soins de soutien (étape 4). Sinon, on passe à l'étape 3.</p>'''),
 ("etape3","Étape 3 : les sites qui n'ont pas répondu",
 '''<p>Lorsque des poches de plus de 4 mm avec saignement, ou des poches de 6 mm ou plus, persistent, plusieurs options existent : répéter l'instrumentation, ou réaliser une chirurgie d'accès, une chirurgie résective ou une chirurgie régénérative. Les recommandations précisent notamment que :</p>
@@ -228,9 +228,10 @@ sections=[
 '''<p>Après le traitement actif, des visites régulières permettent de prévenir la récidive et la progression de la maladie. L'adhésion du patient au programme est recommandée, avec des visites espacées de 3 à 12 mois selon le profil de risque. Cette étape fait l'objet de l'article « Après le traitement parodontal : pourquoi la maintenance compte ».</p>'''),
 ],
 resume="Contrôler la plaque et les facteurs de risque, surfacer sous la gencive, traiter les sites résistants si besoin, puis assurer des soins de soutien réguliers : tel est le chemin recommandé en Europe pour les parodontites de stades I à III.",
-refs=["S3_2020","S3_2020_FIG","S3_STADE4_2022"],
+refs=["S3_2020","S3_2020_FIG","S3_STADE4_2022","NYMAN_1988"],
 related=["le-surfacage-radiculaire-recommandations-europeennes","apres-le-traitement-parodontal-la-maintenance","parodontite-comprendre-la-maladie-des-gencives"],
 claims=[
+ ("Retrait du cément non nécessaire à la guérison (même amélioration avec ou sans retrait, essai de 11 patients sur 24 mois).","NYMAN_1988","Résumé"),
  ("15 revues systématiques, méthode GRADE, consensus d'experts et de parties prenantes ; démarche par étapes, intensité selon le stade.","S3_2020","Résumé de la recommandation"),
  ("Étape 1 : objectifs et recommandations (hygiène, retrait professionnel du biofilm supragingival, arrêt du tabac, contrôle du diabète).","S3_2020_FIG","Étape 1"),
  ("Étape 2 : objectif et critères de fin (aucune poche de 5 mm ou plus avec saignement, aucune poche de 6 mm ou plus).","S3_2020_FIG","Étape 2"),
@@ -242,20 +243,31 @@ claims=[
 # ------------------------------------------------------------------ 5
 dict(
 slug="le-surfacage-radiculaire-recommandations-europeennes",
-title="Le surfaçage radiculaire : ce que recommande la Fédération européenne de parodontologie",
+title="Du surfaçage au débridement parodontal : ce que recommande la Fédération européenne de parodontologie",
 cat="Traitement",
 date="2026-12-07",
-lede="Le surfaçage radiculaire est le geste central du traitement non chirurgical de la parodontite. Voici ce que les recommandations européennes retiennent, et ce qu'elles ne retiennent pas.",
-card="Le geste central du traitement de la parodontite : ce qui est recommandé, et ce qui ne l'est pas.",
+lede="Retirer la plaque et le tartre sous la gencive est le geste central du traitement non chirurgical de la parodontite. On l'a longtemps appelé surfaçage ; on parle aujourd'hui plutôt de débridement parodontal, une approche qui retire le biofilm en respectant la racine. Voici ce que les recommandations européennes retiennent, et ce qu'elles ne retiennent pas.",
+card="Du surfaçage au débridement : le geste central du traitement de la parodontite, ce qui est recommandé et ce qui ne l'est pas.",
 key=[
- "Le surfaçage sous la gencive est fortement recommandé pour réduire les poches, l'inflammation et le nombre de sites atteints.",
- "Il peut être réalisé à la main, aux ultrasons ou en combinant les deux.",
+ "L'instrumentation sous la gencive est fortement recommandée pour réduire les poches, l'inflammation et le nombre de sites atteints.",
+ "L'approche actuelle, le débridement parodontal, vise à retirer le biofilm et le tartre en préservant le cément de la racine, au lieu de le gratter jusqu'à rendre la racine lisse.",
+ "Elle peut être réalisée à la main, aux ultrasons ou en combinant les deux. L'aéropolissage avec des poudres peu abrasives est souvent utilisé en complément pour retirer le biofilm.",
  "Les lasers et la thérapie photodynamique ne sont pas suggérés en complément, et les antibiotiques par voie générale ne sont pas recommandés en routine, sauf situations bien définies de parodontite sévère. En France, la HAS recommande depuis septembre 2026 de ne pas utiliser d'antibiotique appliqué localement.",
  "L'hygiène du patient reste déterminante à chaque étape.",
 ],
 sections=[
 ("geste","En quoi consiste le geste ?",
-'''<p>Dans les recommandations européennes de 2020, cette étape du traitement (instrumentation sous-gingivale) vise à réduire ou à éliminer la plaque et le tartre situés sous la gencive, avec un éventuel retrait d'une partie du cément de la racine.</p>'''),
+'''<p>Dans les recommandations européennes de 2020, cette étape du traitement (instrumentation sous-gingivale) vise à réduire ou à éliminer la plaque et le tartre situés sous la gencive, avec un éventuel retrait d'une partie du cément de la racine. Le texte précise que ces gestes portent plusieurs noms dans la littérature scientifique (débridement, détartrage sous-gingival, surfaçage) et les regroupe sous un terme neutre.</p>'''),
+("debridement","Surfaçage ou débridement : ce qui a changé",
+'''<p>Le mot « surfaçage » vient d'une époque où l'on cherchait à gratter la racine jusqu'à la rendre lisse, en retirant le cément, la fine couche qui la recouvre. On pensait alors que ce cément « malade » empêchait la guérison.</p>
+<p>Les études publiées depuis les années 1980 ont fait évoluer cette idée. Dans un essai clinique de 1988 (Nyman et coll.), mené sur 11 patients au cours d'une chirurgie des gencives, les racines traitées en préservant le cément ont guéri aussi bien que celles dont le cément avait été retiré, avec le même degré d'amélioration de la santé des gencives sur deux ans. L'objectif s'est donc déplacé : il s'agit de retirer le biofilm (la plaque bactérienne) et le tartre, sans user inutilement la racine. C'est ce qu'on appelle aujourd'hui le <strong>débridement parodontal</strong>.</p>
+<p>En pratique, le débridement associe le plus souvent :</p>
+<ul class="check-list">
+<li>des inserts ultrasoniques fins, qui détachent le tartre et le biofilm sous la gencive ;</li>
+<li>l'aéropolissage, un jet d'air, d'eau et de poudre peu abrasive (glycine ou érythritol) qui retire le biofilm sur les surfaces accessibles ;</li>
+<li>des instruments manuels (curettes), utilisés de façon ciblée là où ils sont utiles.</li>
+</ul>
+<p>Ce que disent les preuves, en toute transparence : la recommandation européenne de 2020 recommande indifféremment les instruments manuels ou ultrasoniques, et ne se prononce pas sur l'aéropolissage. Une revue systématique de 2022 (sept essais) conclut que l'aéropolissage à l'érythritol est un complément possible, sans supériorité démontrée sur la profondeur des poches par rapport aux autres méthodes non chirurgicales. Les auteurs soulignent qu'elle est moins agressive pour la gencive.</p>'''),
 ("recommande","Ce qui est recommandé",
 '''<ul class="check-list">
 <li>L'instrumentation sous-gingivale, pour réduire la profondeur des poches, l'inflammation et le nombre de sites atteints (recommandation forte).</li>
@@ -277,11 +289,15 @@ sections=[
 ("apres","Et ensuite ?",
 '''<p>Après le surfaçage, une réévaluation permet de vérifier si les objectifs sont atteints (voir l'article « Traiter une parodontite : les quatre étapes recommandées en Europe »). Les gestes d'hygiène à adopter après la séance sont ceux que votre praticien vous a indiqués.</p>'''),
 ],
-resume="Le surfaçage est la base du traitement non chirurgical de la parodontite. Les recommandations européennes l'appuient fortement et ne retiennent pas, à ce jour, les lasers ni les antibiotiques de routine en complément.",
-refs=["S3_2020","S3_2020_FIG","HAS_ATB_2026"],
+resume="Retirer la plaque et le tartre sous la gencive est la base du traitement non chirurgical de la parodontite. L'approche actuelle, le débridement parodontal, le fait en respectant la racine, aux ultrasons, à l'aéropolissage et à la main. Les recommandations européennes appuient fortement ce geste et ne retiennent pas, à ce jour, les lasers ni les antibiotiques de routine en complément.",
+refs=["S3_2020","S3_2020_FIG","NYMAN_1988","ONISOR_2022","HAS_ATB_2026"],
 related=["traiter-une-parodontite-les-quatre-etapes","antibiotiques-chez-le-dentiste-ce-que-recommande-la-has","apres-le-traitement-parodontal-la-maintenance"],
 claims=[
  ("Objectif de l'instrumentation sous-gingivale (biofilm et tartre sous-gingivaux, éventuel retrait de cément).","S3_2020_FIG","Étape 2, objectif"),
+ ("Plusieurs noms dans la littérature (debridement, scaling, root planing) regroupés sous « subgingival instrumentation ».","S3_2020","Section 6"),
+ ("Essai de 11 patients : même amélioration de la santé parodontale sur 24 mois avec ou sans retrait du cément.","NYMAN_1988","Résumé"),
+ ("Aéropolissage à l'érythritol : pas d'amélioration supérieure des paramètres parodontaux par rapport aux autres traitements non chirurgicaux (7 essais).","ONISOR_2022","Conclusions"),
+ ("L'aéropolissage n'est pas traité par la recommandation S3 2020.","S3_2020","Texte intégral lu (PMC), aucune mention"),
  ("R2.1 et R2.2 : instrumentation recommandée ; manuelle, sonique/ultrasonique ou combinaison.","S3_2020","R2.1, R2.2 (recommandation forte)"),
  ("R2.3 : quadrant ou bouche entière en 24 h (suggéré).","S3_2020","R2.3"),
  ("R1.1 et R1.2 : mêmes conseils d'hygiène à toutes les étapes, engagement du patient.","S3_2020","R1.1, R1.2"),
