@@ -39,4 +39,25 @@ PHOTOS = {
     "Illustration : un implant dont la gencive est enflammée et l'os a reculé, avec un agrandissement, puis trois vignettes de traitement jusqu'à une gencive saine"),
 "prothese-sur-implant-vissee-ou-scellee": _p(
     "Illustration en coupe : à gauche une couronne fixée par une vis sur un implant, à droite une couronne scellée avec du ciment"),
+"bains-de-bouche-quand-sont-ils-utiles": _p(
+    "Illustration : un verre de bain de bouche à côté d'une dent sur sa gencive",
+    "Image provisoire (schéma vectoriel simple, sans IA) : à remplacer par une illustration validée par le Dr Darmon avant la publication."),
+"brosse-a-dents-electrique-ou-manuelle": _p(
+    "Illustration : une brosse à dents manuelle et une brosse à dents électrique à tête ronde",
+    "Image provisoire (schéma vectoriel simple, sans IA) : à remplacer par une illustration validée par le Dr Darmon avant la publication."),
+"tabac-et-gencives-pourquoi-arreter": _p(
+    "Illustration : une dent sur sa gencive et une cigarette brisée barrée",
+    "Image provisoire (schéma vectoriel simple, sans IA) : à remplacer par une illustration validée par le Dr Darmon avant la publication."),
+"grossesse-et-gencives": _p(
+    "Illustration : trois dents avec une gencive rouge et un cœur",
+    "Image provisoire (schéma vectoriel simple, sans IA) : à remplacer par une illustration validée par le Dr Darmon avant la publication."),
+"manque-d-os-avant-un-implant-la-greffe-osseuse": _p(
+    "Illustration en coupe : un implant entouré de granules de substitut osseux, entre deux dents",
+    "Image provisoire (schéma vectoriel simple, sans IA) : à remplacer par une illustration validée par le Dr Darmon avant la publication."),
+"implant-et-dent-le-meme-jour-mise-en-charge-immediate": _p(
+    "Illustration en coupe : un implant surmonté d'une couronne, à côté d'une horloge",
+    "Image provisoire (schéma vectoriel simple, sans IA) : à remplacer par une illustration validée par le Dr Darmon avant la publication."),
+"implants-et-traitements-de-l-osteoporose": _p(
+    "Illustration en coupe : un implant dans un os poreux, entre deux dents",
+    "Image provisoire (schéma vectoriel simple, sans IA) : à remplacer par une illustration validée par le Dr Darmon avant la publication."),
 }

@@ -4,7 +4,7 @@
 Commande :  python3 blog-interne/_outils/generer_blog.py
 
 Produit :
-  - blog/index.html et blog/<article>.html (les 13 articles, auteur : Dr Benjamin Darmon) ;
+  - blog/index.html et blog/<article>.html (tous les articles, auteur : Dr Benjamin Darmon) ;
   - blog-interne/dossier-relecture.html (document interne, accès refusé aux visiteurs) ;
   - le bloc de planification dans .htaccess (un article reste en 404 avant sa date) ;
   - sitemap-blog.php (ne liste que les articles déjà publiés), la ligne Sitemap de robots.txt,
@@ -22,17 +22,19 @@ sys.path.insert(0, str(HERE))
 from refs_blog import REFS
 from articles_blog_1 import ARTICLES_1
 from articles_blog_2 import ARTICLES_2
+from articles_blog_3 import ARTICLES_3
 from enrichissements_blog_1 import ENRICH_1
 from enrichissements_blog_2 import ENRICH_2
+from enrichissements_blog_3 import ENRICH_3
 from photos_blog import PHOTOS
 
 ROOT = HERE.parents[1]
 VERSION = "20261005k"
 SITE = "https://www.dentiste-paris12.com"
 VERIF_DATE = "9 novembre 2026"   # date de vérification des sources : à mettre à jour avant chaque mise en ligne
-ARTICLES = ARTICLES_1 + ARTICLES_2
+ARTICLES = ARTICLES_1 + ARTICLES_2 + ARTICLES_3
 BY_SLUG = {a["slug"]: a for a in ARTICLES}
-ENRICH = {**ENRICH_1, **ENRICH_2}
+ENRICH = {**ENRICH_1, **ENRICH_2, **ENRICH_3}
 assert set(ENRICH) == set(BY_SLUG), "enrichissements manquants ou en trop"
 assert set(PHOTOS) == set(BY_SLUG), "photos manquantes ou en trop"
 for _a in ARTICLES:   # les affirmations ajoutées par les enrichissements rejoignent le dossier de relecture
@@ -378,11 +380,12 @@ def build_dossier():
     p.append('''<section class="page-hero"><div class="wrap">
 <p class="breadcrumb"><span>Blog (document interne)</span></p>
 <h1>Dossier de relecture du blog</h1>
-<p class="lede">Ce dossier relie chaque affirmation importante des 13 articles à sa source, et conserve la revue critique réalisée avant la mise en ligne.</p>
+<p class="lede">Ce dossier relie chaque affirmation importante des ''' + str(len(ARTICLES)) + ''' articles à sa source, et conserve la revue critique réalisée avant la mise en ligne.</p>
 </div></section>
 <section><div class="wrap measure-wide">
 <h2>1. Statut de ces vérifications</h2>
 <p>Les articles ont été rédigés par Claude (IA) à partir des sources listées plus bas. Ils sont publiés sous le nom du Dr Benjamin Darmon, qui en assume la responsabilité. Avant la mise en ligne, ils ont fait l'objet d'une revue critique par deux agents IA qui jouent un rôle : un responsable scientifique et un membre de l'Ordre. Ces revues sont une simulation de travail. Elles ne sont ni des validations réelles ni des avis de l'Ordre, et les articles ne s'en prévalent nulle part.</p>
+<p><strong>Deuxième série (articles 14 à 20, publiés à partir du 8 février 2027).</strong> Rédigés par Claude (IA) le 14 décembre 2026 à partir des sources listées plus bas, lues le même jour. Ils n'ont pas fait l'objet des revues critiques simulées décrites plus bas : la relecture du Dr Darmon est la seule relecture prévue avant leur publication. Points à regarder en priorité : le rapport de l'EFP sur la grossesse et les énoncés de l'ITI ont été produits avec le soutien d'industriels ; deux revues Cochrane sur l'os et les implants sont anciennes (recherches de 2009 et 2014) ; les illustrations de ces articles sont provisoires.</p>
 <h2>2. Calendrier de publication (un article par semaine)</h2>
 <p>Chaque article reste en erreur 404 avant sa date (règle écrite dans le fichier .htaccess) et n'apparaît dans le plan du site qu'à partir de cette date.</p>
 <table class="dossier-table"><thead><tr><th>Publication</th><th>Thème</th><th>Article</th></tr></thead><tbody>

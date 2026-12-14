@@ -39,6 +39,9 @@ CHIPS = {
     "assoc": ('chip chip-case', 'Associé à un risque accru'),
     "moins": ('chip chip-sug', 'Données moins tranchées'),
     "inc": ('chip chip-no', 'On ne sait pas encore'),
+    "poss": ('chip chip-sug', 'Possible'),
+    "evit": ('chip chip-no', 'À éviter'),
+    "contre": ('chip chip-no', 'Contre-indiqué'),
 }
 
 def verdict_table(rows, caption, head=("Situation", "Position"), label="Tableau récapitulatif"):

@@ -113,4 +113,69 @@ REFS = {
     "DGCCRF_DENTISTE": (
         "Direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF). Fiche pratique « Dentiste » (20 mars 2026).",
         "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/dentiste", "OK (page lue le 14 décembre 2026)"),
+    # ---------------------------------------------------------- deuxième série (sources lues le 14 décembre 2026)
+    "JAMES_2017": (
+        "James P, Worthington HV, Parnell C, Harding M, Lamont T, Cheung A, Whelton H, Riley P. "
+        "Chlorhexidine mouthrinse as an adjunctive treatment for gingival health. <em>Cochrane Database Syst Rev</em>. 2017;3:CD008676. doi:10.1002/14651858.CD008676.pub2",
+        "https://doi.org/10.1002/14651858.CD008676.pub2", "OK (résumé lu sur PMC ; texte complet non ouvert)"),
+    "YAACOB_2014": (
+        "Yaacob M, Worthington HV, Deacon SA, Deery C, Walmsley AD, Robinson PG, Glenny AM. "
+        "Powered versus manual toothbrushing for oral health. <em>Cochrane Database Syst Rev</em>. 2014;(6):CD002281. doi:10.1002/14651858.CD002281.pub3",
+        "https://doi.org/10.1002/14651858.CD002281.pub3", "OK (résumé et résumé en langage simple lus sur cochrane.org ; aucune version plus récente trouvée)"),
+    "LEITE_2018": (
+        "Leite FRM, Nascimento GG, Scheutz F, López R. Effect of smoking on periodontitis: a systematic review and meta-regression. "
+        "<em>Am J Prev Med</em>. 2018;54(6):831-841. doi:10.1016/j.amepre.2018.02.014",
+        "https://doi.org/10.1016/j.amepre.2018.02.014", "OK (résumé lu ; texte complet non ouvert)"),
+    "LEITE_2019": (
+        "Leite FRM, Nascimento GG, Baake S, Pedersen LD, Scheutz F, López R. Impact of smoking cessation on periodontitis: a systematic review and meta-analysis "
+        "of prospective longitudinal observational and interventional studies. <em>Nicotine Tob Res</em>. 2019;21(12):1600-1608. doi:10.1093/ntr/nty147",
+        "https://doi.org/10.1093/ntr/nty147", "OK (résumé lu sur le site de l'éditeur)"),
+    "TIS_TRAITEMENT": (
+        "Santé publique France, Tabac info service (publié sur Santé.fr). J'arrête de fumer, je choisis un traitement adapté (mise à jour du 26 octobre 2026).",
+        "https://www.sante.fr/jarrete-de-fumer-je-choisis-un-traitement-adapte", "OK (page lue le 14 décembre 2026)"),
+    "EFP_GROSSESSE": (
+        "Figuero E, Sanz M (coord.). Women's oral health during pregnancy. Fédération européenne de parodontologie (EFP), projet « Oral health and pregnancy » "
+        "(rapport réalisé en partenariat avec un industriel ; références jusqu'en 2017).",
+        "https://www.efp.org/publications/projects/oralhealthandpregnancy/reports/womens-oral-health.pdf", "OK (rapport lu ; date exacte non indiquée, vers 2017-2018)"),
+    "SANZ_GROSSESSE_2013": (
+        "Sanz M, Kornman K, Working group 3 of the joint EFP/AAP workshop. Periodontitis and adverse pregnancy outcomes: consensus report of the Joint EFP/AAP Workshop "
+        "on Periodontitis and Systemic Diseases. <em>J Clin Periodontol</em>. 2013;40(Suppl 14):S164-S169. doi:10.1111/jcpe.12083",
+        "https://doi.org/10.1111/jcpe.12083", "OK (résumé lu en partie : épidémiologie et mécanismes)"),
+    "IHEOZOR_2017": (
+        "Iheozor-Ejiofor Z, Middleton P, Esposito M, Glenny AM. Treating periodontal disease for preventing adverse birth outcomes in pregnant women. "
+        "<em>Cochrane Database Syst Rev</em>. 2017;6:CD005297. doi:10.1002/14651858.CD005297.pub3",
+        "https://doi.org/10.1002/14651858.CD005297.pub3", "OK (messages clés et résultats lus sur cochrane.org)"),
+    "SP_GROSSESSE": (
+        "Service-public.gouv.fr (Direction de l'information légale et administrative). Femme enceinte : prise en charge à 100 % (Assurance maladie). Vérifié le 7 août 2026.",
+        "https://www.service-public.gouv.fr/particuliers/actualites/A15640", "OK (page lue le 14 décembre 2026 ; à relire à la date de publication)"),
+    "ESPOSITO_AUG_2009": (
+        "Esposito M, et al. Interventions for replacing missing teeth: horizontal and vertical bone augmentation techniques for dental implant treatment. "
+        "<em>Cochrane Database Syst Rev</em>. 2009;(4):CD003607. doi:10.1002/14651858.CD003607.pub4",
+        "https://doi.org/10.1002/14651858.CD003607.pub4", "OK (résumé lu sur cochrane.org ; recherche de 2009, revue ancienne ; liste complète des auteurs non reprise)"),
+    "ESPOSITO_SINUS_2014": (
+        "Esposito M, Felice P, Worthington HV. Interventions for replacing missing teeth: augmentation procedures of the maxillary sinus. "
+        "<em>Cochrane Database Syst Rev</em>. 2014;(5):CD008397. doi:10.1002/14651858.CD008397.pub2",
+        "https://doi.org/10.1002/14651858.CD008397.pub2", "OK (résumé lu sur cochrane.org)"),
+    "ESPOSITO_LOAD_2013": (
+        "Esposito M, Grusovin MG, Maghaireh H, Worthington HV. Interventions for replacing missing teeth: different times for loading dental implants. "
+        "<em>Cochrane Database Syst Rev</em>. 2013;(3):CD003878. doi:10.1002/14651858.CD003878.pub5",
+        "https://doi.org/10.1002/14651858.CD003878.pub5", "OK (résumé lu sur cochrane.org)"),
+    "ITI_2018_LOAD": (
+        "International Team for Implantology (ITI). Implant placement and loading protocols : énoncés de consensus de la conférence de consensus ITI 2018 "
+        "(groupe prothèse et implantologie).",
+        "https://academy.iti.org/academy/consensus-database/consensus-statement/-/consensus/implant-placement-and-loading-protocols/1802",
+        "OK (énoncés lus sur la base de consensus de l'ITI ; fondation liée à un fabricant d'implants, à signaler)"),
+    "ITI_2018_PROM": (
+        "International Team for Implantology (ITI). Immediate loading vs. early/conventional loading of immediately placed implants in partially edentulous patients "
+        "from the patients' perspective : énoncés de consensus de la conférence ITI 2018.",
+        "https://academy.iti.org/academy/consensus-database/consensus-statement/-/consensus/immediate-loading-vs-early-conventional-loading-of-immediately-placed-implants-in-partially-edentulous-patients-from-the-patients-perspective/1812",
+        "OK (énoncés lus ; même remarque sur l'ITI)"),
+    "AAOMS_2022": (
+        "Ruggiero SL, et al. American Association of Oral and Maxillofacial Surgeons' position paper on medication-related osteonecrosis of the jaws: 2022 update. "
+        "<em>J Oral Maxillofac Surg</em>. 2022;80(5):920-943. doi:10.1016/j.joms.2022.02.008",
+        "https://aaoms.org/wp-content/uploads/2024/03/mronj_position_paper.pdf", "OK (texte lu sur le site de l'AAOMS ; liste complète des auteurs non reprise)"),
+    "GRIO_ONM": (
+        "Groupe de recherche et d'information sur les ostéoporoses (GRIO). Fiche « Problématiques bucco-dentaires » : traitements anti-ostéoporotiques et ostéonécrose de la mâchoire "
+        "(modifiée le 8 juillet 2025).",
+        "https://www.grio.org/fiches-du-grio-pdf.php?id=19", "OK (fiche lue le 14 décembre 2026)"),
 }

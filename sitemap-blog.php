@@ -17,7 +17,14 @@ $articles = [
   ['slug' => 'implants-dentaires-survie-a-dix-ans-que-disent-les-etudes', 'date' => '2027-01-11'],
   ['slug' => 'peut-on-poser-un-implant-apres-une-parodontite', 'date' => '2027-01-18'],
   ['slug' => 'peri-implantite-reconnaitre-prevenir-traiter', 'date' => '2027-01-25'],
-  ['slug' => 'prothese-sur-implant-vissee-ou-scellee', 'date' => '2027-02-01']
+  ['slug' => 'prothese-sur-implant-vissee-ou-scellee', 'date' => '2027-02-01'],
+  ['slug' => 'bains-de-bouche-quand-sont-ils-utiles', 'date' => '2027-02-08'],
+  ['slug' => 'brosse-a-dents-electrique-ou-manuelle', 'date' => '2027-02-15'],
+  ['slug' => 'tabac-et-gencives-pourquoi-arreter', 'date' => '2027-02-22'],
+  ['slug' => 'grossesse-et-gencives', 'date' => '2027-03-01'],
+  ['slug' => 'manque-d-os-avant-un-implant-la-greffe-osseuse', 'date' => '2027-03-08'],
+  ['slug' => 'implant-et-dent-le-meme-jour-mise-en-charge-immediate', 'date' => '2027-03-15'],
+  ['slug' => 'implants-et-traitements-de-l-osteoporose', 'date' => '2027-03-22']
 ];
 echo '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
 echo '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' . "\n";
