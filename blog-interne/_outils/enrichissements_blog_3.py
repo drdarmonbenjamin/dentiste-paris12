@@ -219,7 +219,7 @@ figs={
 ], "Trois façons de répondre à un manque d'os, d'après les revues Cochrane.", label="Solutions en cas de manque d'os"),
 "sinus": verdict_table([
  ("Comblement du sinus ou implants courts (hauteur d'os de 4 à 9 mm)", "inc", "Les données ne permettent pas de départager les deux options sur l'échec."),
- ("Complications", "moins", "Plus fréquentes avec le comblement du sinus."),
+ ("Complications du comblement du sinus", "assoc", "Plus fréquentes qu'avec des implants courts."),
  ("Une technique de comblement meilleure que les autres", "inc", "Aucune ne s'est montrée supérieure."),
 ], "Comblement du sinus : ce que montre la revue Cochrane de 2014 (18 essais).", head=("Question", "Réponse des études"), label="Comblement du sinus : ce que montrent les études"),
 },
