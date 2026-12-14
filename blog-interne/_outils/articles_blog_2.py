@@ -81,10 +81,10 @@ sections=[
 ("remboursement","Et le remboursement ?",
 '''<p>En novembre 2024, à la demande de l'Assurance maladie, la HAS a rendu un avis favorable au remboursement de ces prises en charge dans l'édentement complet et dans l'édentement unitaire, pour la population générale. Selon le communiqué de la HAS, la pose d'implants n'est pas remboursée pour la majorité des patients. Un avis de la HAS n'est pas une décision de remboursement : ce sont l'Assurance maladie et les pouvoirs publics qui décident des actes pris en charge et de leurs tarifs.</p>
 <p>Pour savoir ce qui est remboursé aujourd'hui, consultez le site ameli.fr et interrogez votre organisme complémentaire. Certaines situations particulières, comme les agénésies dentaires multiples liées à une maladie rare, sont prises en charge dans des conditions décrites sur ameli.fr.</p>
-<p>Avant tout traitement, vous avez le droit de recevoir un devis détaillé indiquant le prix de chaque acte et ce qui est pris en charge.</p>'''),
+<p>Avant la pose d'une prothèse sur mesure, comme une couronne, votre dentiste doit vous remettre un devis écrit. Il décrit le traitement envisagé et indique le montant des honoraires ainsi que la part prise en charge par l'Assurance maladie.</p>'''),
 ],
 resume="La HAS décrit un parcours en trois phases : un bilan avant la pose, le traitement, puis une maintenance durable. Elle juge valides les prothèses sur implants dans l'édentement complet et unitaire, et a rendu en 2024 un avis favorable à leur remboursement, qui n'est pas en soi une décision de prise en charge.",
-refs=["HAS_IMPL_2024","HAS_IMPL_COMM","AMELI_AGENESIES"],
+refs=["HAS_IMPL_2024","HAS_IMPL_COMM","AMELI_AGENESIES","AMELI_DEVIS","DGCCRF_DENTISTE"],
 related=["implants-dentaires-survie-a-dix-ans-que-disent-les-etudes","peut-on-poser-un-implant-apres-une-parodontite","prothese-sur-implant-vissee-ou-scellee"],
 claims=[
  ("Évaluation validée en octobre 2024, décision du Collège du 17 octobre 2024, mise en ligne le 6 novembre 2024.","HAS_IMPL_2024","Page HAS"),
@@ -92,6 +92,7 @@ claims=[
  ("Parcours en trois phases (préthérapeutique, thérapeutique, postthérapeutique) avec leur contenu.","HAS_IMPL_2024","Page HAS, parcours de soins"),
  ("Édentement unitaire : une ou deux dents ; avis favorable pour la population générale ; la pose d'implants n'est pas remboursée pour la majorité des patients ; prérequis : bouche assainie, sans pathologie active, bonne hygiène.","HAS_IMPL_COMM","Communiqué HAS du 6 novembre 2024"),
  ("Prise en charge de la pose d'implants pour les agénésies dentaires multiples liées à une maladie rare (conditions décrites par l'Assurance maladie). La question écrite n° 12379, qui affirmait que la pose d'implants est « hors nomenclature », a été écartée comme source : c'est l'affirmation d'un parlementaire, pas une source administrative.","AMELI_AGENESIES","Page ameli. A revérifier sur ameli.fr et à la date de publication."),
+ ("Devis écrit remis avant la pose d'une prothèse sur mesure (couronne, bridge, prothèse amovible) ; il décrit le traitement, indique le montant des honoraires et la part prise en charge par l'Assurance maladie.","AMELI_DEVIS","Page ameli « Comprendre le devis de votre dentiste » (mise à jour du 26 mars 2026), lue le 14 décembre 2026 ; recoupée avec la fiche DGCCRF « Dentiste » du 20 mars 2026 (devis obligatoire avant la pose d'un dispositif médical sur mesure, montant global et part de l'Assurance maladie). Remplace l'attribution erronée à AMELI_AGENESIES et la formulation précédente « avant tout traitement ... prix de chaque acte », non soutenue par ces sources."),
 ],
 ),
 # ------------------------------------------------------------------ 10

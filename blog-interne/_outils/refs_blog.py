@@ -107,4 +107,10 @@ REFS = {
     "AMELI_AGENESIES": (
         "Assurance Maladie (ameli). Agénésies dentaires multiples (enfant, adulte) : soins et prothèses dentaires pris en charge.",
         "https://www.ameli.fr/assure/remboursements/rembourse/soins-protheses-dentaires-optique-audition/consultations-soins-protheses-dentaires/agenesies-dentaires-multiples-enfant-adulte", "OK (page lue le 31 octobre 2026 ; à relire à la date de publication)"),
+    "AMELI_DEVIS": (
+        "Assurance Maladie (ameli). Comprendre le devis de votre dentiste (page mise à jour le 26 mars 2026).",
+        "https://www.ameli.fr/assure/remboursements/rembourse/soins-protheses-dentaires-optique-audition/consultations-soins-protheses-dentaires/comprendre-devis-dentiste", "OK (page lue le 14 décembre 2026)"),
+    "DGCCRF_DENTISTE": (
+        "Direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF). Fiche pratique « Dentiste » (20 mars 2026).",
+        "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/dentiste", "OK (page lue le 14 décembre 2026)"),
 }

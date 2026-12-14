@@ -99,7 +99,7 @@ more=[
  """<p>Parmi les prérequis cités par la HAS : une bouche assainie, sans pathologie active, avec une bonne hygiène bucco-dentaire. C'est pourquoi une maladie des gencives doit être traitée avant d'envisager la pose. Voir l'article « Peut-on poser un implant après une parodontite ? ».</p>"""),
 ("devis", "Avant de vous décider",
  """<ul class="check-list">
-<li>Vous avez le droit de recevoir un devis détaillé indiquant le prix de chaque acte et ce qui est pris en charge.</li>
+<li>Avant la pose d'une prothèse sur mesure, comme une couronne, votre dentiste doit vous remettre un devis écrit. Il décrit le traitement envisagé et indique le montant des honoraires ainsi que la part prise en charge par l'Assurance maladie.</li>
 <li>Le consentement éclairé fait partie de la phase qui précède le traitement : posez toutes vos questions avant de décider.</li>
 <li>Renseignez-vous sur ameli.fr et auprès de votre organisme complémentaire pour savoir ce qui est remboursé aujourd'hui.</li>
 </ul>"""),
@@ -126,7 +126,7 @@ faq=[
  ("Les implants sont-ils remboursés ?",
   "La HAS a rendu en 2024 un avis favorable au remboursement, mais cet avis n'est pas une décision de remboursement. Selon son communiqué, la pose d'implants n'est pas remboursée pour la majorité des patients. Consultez ameli.fr et votre organisme complémentaire."),
  ("Ai-je droit à un devis ?",
-  "Oui. Avant tout traitement, vous avez le droit de recevoir un devis détaillé indiquant le prix de chaque acte et ce qui est pris en charge."),
+  "Oui. Avant la pose d'une prothèse sur mesure, comme une couronne, votre dentiste doit vous remettre un devis écrit. Il décrit le traitement envisagé et indique le montant des honoraires ainsi que la part prise en charge par l'Assurance maladie."),
  ("Pourquoi la HAS parle-t-elle de bouche assainie ?",
   "C'est un prérequis : une bouche sans pathologie active et avec une bonne hygiène bucco-dentaire doit précéder la pose."),
  ("Un suivi est-il nécessaire après la pose ?",
@@ -135,7 +135,7 @@ faq=[
 claims_more=[
  ("Cartes édentement complet / unitaire et phases : reprennent les contenus du corps de l'article.","HAS_IMPL_2024","Page HAS"),
  ("Distinction avis HAS / décision de remboursement : reprend le corps de l'article (avis d'octobre 2024).","HAS_IMPL_COMM","Communiqué du 6 novembre 2024"),
- ("Droit à un devis détaillé : reprend le corps de l'article.","AMELI_AGENESIES","Reprise du texte de l'article ; à revérifier à la date de publication"),
+ ("Devis écrit avant la pose d'une prothèse sur mesure (encadré et FAQ) : reprend le corps de l'article.","AMELI_DEVIS","Page ameli lue le 14 décembre 2026, recoupée avec la fiche DGCCRF « Dentiste » (DGCCRF_DENTISTE)"),
 ],
 )
 
