@@ -49,8 +49,8 @@ PHOTOS = {
     "Illustration : une dent sur sa gencive et une cigarette brisée barrée",
     "Image provisoire (schéma vectoriel simple, sans IA) : à remplacer par une illustration validée par le Dr Darmon avant la publication."),
 "grossesse-et-gencives": _p(
-    "Illustration : trois dents avec une gencive rouge et un cœur",
-    "Image provisoire (schéma vectoriel simple, sans IA) : à remplacer par une illustration validée par le Dr Darmon avant la publication."),
+    "Illustration en quatre vignettes : une femme enceinte et une gencive enflammée, une petite boule rouge sur la gencive entre deux dents, une femme enceinte au fauteuil dentaire, une brosse à dents, du fil dentaire et un verre d'eau",
+    "Illustration fournie par le Dr Darmon le 15 décembre 2026 (composition de quatre vignettes), placée sans recadrage sur un fond bleu clair."),
 "manque-d-os-avant-un-implant-la-greffe-osseuse": _p(
     "Illustration en coupe : un implant entouré de granules de substitut osseux, entre deux dents",
     "Image provisoire (schéma vectoriel simple, sans IA) : à remplacer par une illustration validée par le Dr Darmon avant la publication."),
