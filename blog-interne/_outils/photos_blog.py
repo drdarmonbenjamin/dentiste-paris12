@@ -40,24 +40,24 @@ PHOTOS = {
 "prothese-sur-implant-vissee-ou-scellee": _p(
     "Illustration en coupe : à gauche une couronne fixée par une vis sur un implant, à droite une couronne scellée avec du ciment"),
 "bains-de-bouche-quand-sont-ils-utiles": _p(
-    "Illustration : un verre de bain de bouche à côté d'une dent sur sa gencive",
-    "Image provisoire (schéma vectoriel simple, sans IA) : à remplacer par une illustration validée par le Dr Darmon avant la publication."),
+    "Illustration : un verre de bain de bouche bleu, une feuille de menthe et une dent sur sa gencive",
+    "Illustration générée par IA, fournie par le Dr Darmon le 15 décembre 2026 (extraite d'une composition puis recadrée)."),
 "brosse-a-dents-electrique-ou-manuelle": _p(
-    "Illustration : une brosse à dents manuelle et une brosse à dents électrique à tête ronde",
-    "Image provisoire (schéma vectoriel simple, sans IA) : à remplacer par une illustration validée par le Dr Darmon avant la publication."),
+    "Illustration : une brosse à dents électrique à tête ronde et une brosse à dents manuelle",
+    "Illustration générée par IA, fournie par le Dr Darmon le 15 décembre 2026 (extraite d'une composition puis recadrée)."),
 "tabac-et-gencives-pourquoi-arreter": _p(
-    "Illustration : une dent sur sa gencive et une cigarette brisée barrée",
-    "Image provisoire (schéma vectoriel simple, sans IA) : à remplacer par une illustration validée par le Dr Darmon avant la publication."),
+    "Illustration : deux dents sur une gencive rouge et une cigarette brisée dans un panneau d'interdiction",
+    "Illustration générée par IA, fournie par le Dr Darmon le 15 décembre 2026 (extraite d'une composition puis recadrée)."),
 "grossesse-et-gencives": _p(
     "Illustration en quatre vignettes : une femme enceinte et une gencive enflammée, une petite boule rouge sur la gencive entre deux dents, une femme enceinte au fauteuil dentaire, une brosse à dents, du fil dentaire et un verre d'eau",
     "Illustration fournie par le Dr Darmon le 15 décembre 2026 (composition de quatre vignettes), placée sans recadrage sur un fond bleu clair."),
 "manque-d-os-avant-un-implant-la-greffe-osseuse": _p(
-    "Illustration en coupe : un implant entouré de granules de substitut osseux, entre deux dents",
-    "Image provisoire (schéma vectoriel simple, sans IA) : à remplacer par une illustration validée par le Dr Darmon avant la publication."),
+    "Illustration en coupe : un implant entouré de granules de substitut osseux entre deux dents, et une spatule de granules",
+    "Illustration générée par IA, fournie par le Dr Darmon le 15 décembre 2026 (extraite d'une composition puis recadrée)."),
 "implant-et-dent-le-meme-jour-mise-en-charge-immediate": _p(
-    "Illustration en coupe : un implant surmonté d'une couronne, à côté d'une horloge",
-    "Image provisoire (schéma vectoriel simple, sans IA) : à remplacer par une illustration validée par le Dr Darmon avant la publication."),
+    "Illustration en coupe : un implant surmonté d'une couronne entre deux dents, à côté d'une horloge",
+    "Illustration générée par IA, fournie par le Dr Darmon le 15 décembre 2026 (extraite d'une composition puis recadrée)."),
 "implants-et-traitements-de-l-osteoporose": _p(
-    "Illustration en coupe : un implant dans un os poreux, entre deux dents",
-    "Image provisoire (schéma vectoriel simple, sans IA) : à remplacer par une illustration validée par le Dr Darmon avant la publication."),
+    "Illustration en coupe : un implant entre deux dents dans un os poreux, avec un agrandissement de l'os",
+    "Illustration générée par IA, fournie par le Dr Darmon le 15 décembre 2026 (extraite d'une composition puis recadrée)."),
 }
