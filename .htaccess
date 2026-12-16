@@ -43,17 +43,17 @@ RewriteRule ^blog/prothese-sur-implant-vissee-ou-scellee(\.html)?$ - [R=404,L]
 RewriteCond %{TIME} <20270208000000
 RewriteRule ^blog/bains-de-bouche-quand-sont-ils-utiles(\.html)?$ - [R=404,L]
 RewriteCond %{TIME} <20270215000000
-RewriteRule ^blog/brosse-a-dents-electrique-ou-manuelle(\.html)?$ - [R=404,L]
-RewriteCond %{TIME} <20270222000000
-RewriteRule ^blog/tabac-et-gencives-pourquoi-arreter(\.html)?$ - [R=404,L]
-RewriteCond %{TIME} <20270301000000
-RewriteRule ^blog/grossesse-et-gencives(\.html)?$ - [R=404,L]
-RewriteCond %{TIME} <20270308000000
 RewriteRule ^blog/manque-d-os-avant-un-implant-la-greffe-osseuse(\.html)?$ - [R=404,L]
-RewriteCond %{TIME} <20270315000000
+RewriteCond %{TIME} <20270222000000
+RewriteRule ^blog/brosse-a-dents-electrique-ou-manuelle(\.html)?$ - [R=404,L]
+RewriteCond %{TIME} <20270301000000
 RewriteRule ^blog/implant-et-dent-le-meme-jour-mise-en-charge-immediate(\.html)?$ - [R=404,L]
-RewriteCond %{TIME} <20270322000000
+RewriteCond %{TIME} <20270308000000
+RewriteRule ^blog/tabac-et-gencives-pourquoi-arreter(\.html)?$ - [R=404,L]
+RewriteCond %{TIME} <20270315000000
 RewriteRule ^blog/implants-et-traitements-de-l-osteoporose(\.html)?$ - [R=404,L]
+RewriteCond %{TIME} <20270322000000
+RewriteRule ^blog/grossesse-et-gencives(\.html)?$ - [R=404,L]
 # BLOG-PLANNING-FIN
 
 # --- Anciennes fiches PDF (WordPress) -> fiches HTML correspondantes ---

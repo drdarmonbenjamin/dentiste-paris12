@@ -57,7 +57,7 @@ dict(
 slug="brosse-a-dents-electrique-ou-manuelle",
 title="Brosse à dents électrique ou manuelle : ce que montrent les études",
 cat="Gencives",
-date="2027-02-15",
+date="2027-02-22",
 lede="La question revient souvent au fauteuil. Une revue Cochrane a comparé les deux types de brosse dans 56 études : voici ce qu'elle mesure, et ce qu'elle ne permet pas de dire.",
 card="Un avantage modeste pour la brosse électrique sur la plaque et la gingivite, dont l'intérêt à long terme reste incertain.",
 key=[
@@ -98,7 +98,7 @@ dict(
 slug="tabac-et-gencives-pourquoi-arreter",
 title="Tabac et gencives : pourquoi arrêter change le traitement",
 cat="Santé générale",
-date="2027-02-22",
+date="2027-03-08",
 lede="Le tabac est un facteur de risque reconnu de la parodontite. Les études disponibles montrent que l'arrêt fait baisser ce risque, et les recommandations font de l'aide à l'arrêt une partie du traitement.",
 card="Le tabac augmente le risque de parodontite ; l'arrêt le ramène à celui des non-fumeurs.",
 key=[
@@ -144,7 +144,7 @@ dict(
 slug="grossesse-et-gencives",
 title="Grossesse et gencives : ce qu'il faut savoir",
 cat="Santé générale",
-date="2027-03-01",
+date="2027-03-22",
 lede="Pendant la grossesse, les gencives saignent plus facilement chez beaucoup de femmes. Pourquoi, est-ce grave, et peut-on se faire soigner ? Le point sur ce que disent la Fédération européenne de parodontologie et la Cochrane.",
 card="Gingivite de grossesse, examen pris en charge, soins possibles : ce que disent les études.",
 key=[
@@ -186,7 +186,7 @@ dict(
 slug="manque-d-os-avant-un-implant-la-greffe-osseuse",
 title="Manque d'os avant un implant : à quoi sert une greffe ?",
 cat="Implants",
-date="2027-03-08",
+date="2027-02-15",
 lede="Pour tenir, un implant doit être entouré d'assez d'os. Lorsque l'os manque, plusieurs solutions existent : augmenter le volume d'os, ou adapter l'implant. Voici ce qu'en disent les revues Cochrane.",
 card="Greffe, comblement du sinus ou implant court : ce que comparent les études, et leurs limites.",
 key=[
@@ -233,7 +233,7 @@ dict(
 slug="implant-et-dent-le-meme-jour-mise-en-charge-immediate",
 title="Implant et dent le même jour : mise en esthétique ou mise en charge immédiate ?",
 cat="Implants",
-date="2027-03-15",
+date="2027-03-01",
 lede="Repartir avec une dent fixe le jour de la pose de l'implant recouvre deux situations différentes : la mise en esthétique immédiate, le plus souvent pour une dent unitaire, et la mise en charge immédiate, le plus souvent pour un bridge complet sur plusieurs implants. Ce que disent la Cochrane et les consensus internationaux.",
 card="Dent provisoire sans contact ou bridge qui sert à mâcher : deux protocoles différents, à des conditions précises.",
 key=[
@@ -288,7 +288,7 @@ dict(
 slug="implants-et-traitements-de-l-osteoporose",
 title="Implants et traitements de l'ostéoporose : ce qu'il faut signaler",
 cat="Implants",
-date="2027-03-22",
+date="2027-03-15",
 lede="Certains médicaments de l'ostéoporose sont associés à une complication rare de la mâchoire, l'ostéonécrose. Faut-il renoncer à un implant ? Faut-il arrêter son traitement ? Ce que disent les recommandations.",
 card="Un risque rare, des précautions connues : signalez votre traitement et ne l'arrêtez pas de vous-même.",
 key=[
