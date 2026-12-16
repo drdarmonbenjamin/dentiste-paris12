@@ -258,51 +258,57 @@ claims_more=[
 
 # ------------------------------------------------------------------ 19
 ENRICH_3["implant-et-dent-le-meme-jour-mise-en-charge-immediate"] = dict(
-seo_title="Implant et dent le même jour ?",
-meta="Mise en charge immédiate d'un implant : ce que montrent la revue Cochrane et le consensus ITI de 2018, et les conditions à réunir.",
+seo_title="Implant et dent le même jour",
+meta="Mise en esthétique immédiate (dent unitaire) ou mise en charge immédiate (bridge complet) : ce que disent la Cochrane et les consensus de l'ITI.",
 figs={
-"definitions": scale([
- ("Dans la semaine", "Mise en charge immédiate", 3),
- ("1 semaine à 2 mois", "Mise en charge précoce", 2),
- ("Plus de 2 mois", "Mise en charge conventionnelle", 1),
-], "Les trois délais de mise en charge, selon le consensus de l'ITI de 2018.", label="Délais de mise en charge"),
-"conditions": verdict_table([
- ("Implant stable dès sa pose", "oui", "Condition préalable selon la revue Cochrane."),
- ("Infection aiguë au niveau de la dent à remplacer", "evit", "Pour une pose et une mise en charge le jour de l'extraction."),
- ("Parois de l'os et gencive suffisamment épaisses", "oui", "Pour une pose et une mise en charge le jour de l'extraction."),
- ("Besoin d'augmenter le volume d'os", "cas", "Peut empêcher d'obtenir le résultat prévu."),
+"definitions": cards([
+ ("Mise en esthétique immédiate", "Dent provisoire fixée dans la semaine, sans contact avec les dents opposées. Surtout pour une dent unitaire."),
+ ("Mise en charge immédiate", "Prothèse fixée dans la semaine, en contact avec les dents opposées : elle sert à mâcher. Surtout pour un bridge complet sur plusieurs implants."),
+], "Deux protocoles différents, selon que la prothèse provisoire participe ou non à la mastication (définitions du consensus de l'ITI de 2018).", label="Mise en esthétique et mise en charge immédiates"),
+"esthetique": verdict_table([
+ ("Dent unitaire, survie de l'implant et os autour de l'implant", "oui", "Données solides pour la mise en charge immédiate comme conventionnelle."),
+ ("Dent unitaire à l'avant, esthétique très exigeante", "cas", "Données sur la gencive insuffisantes : prudence et expérience."),
+ ("Molaire du haut", "evit", "La mise en charge conventionnelle reste le protocole de choix."),
+ ("Implant stable dès sa pose", "oui", "Condition préalable."),
+], "Dent unitaire : ce que dit le consensus de l'ITI de 2013.", head=("Situation", "Position"), label="Dent unitaire : mise en charge immédiate"),
+"fonction": verdict_table([
+ ("Bridge provisoire fixe d'un seul tenant sur plusieurs implants", "oui", "Aussi prévisible que la mise en charge précoce ou conventionnelle."),
+ ("Stabilité vérifiée pour chaque implant", "oui", "Avant toute mise en charge."),
+ ("Augmentation osseuse ou comblement du sinus réalisé en même temps", "cas", "Contre-indication relative."),
  ("Solution de repli prévue dès la planification", "oui", ""),
-], "Quelques conditions citées par la revue Cochrane et le consensus de l'ITI.", head=("Élément", "Position"), label="Conditions de la mise en charge immédiate"),
+], "Mâchoire entièrement édentée : ce que disent les consensus de l'ITI de 2013 et 2018.", head=("Élément", "Position"), label="Bridge complet : mise en charge immédiate"),
 },
 more=[
 ("repli", "Pourquoi prévoir un plan B ?",
- """<p>La décision finale dépend souvent de ce que le praticien constate pendant l'intervention, notamment la stabilité de l'implant. C'est pourquoi le consensus de l'ITI recommande d'inclure dès le départ, dans la planification et dans l'information du patient, une solution alternative : par exemple attendre la cicatrisation avant de fixer la dent.</p>"""),
+ """<p>La décision finale dépend souvent de ce que le praticien constate pendant l'intervention, notamment la stabilité de chaque implant. C'est pourquoi les consensus de l'ITI recommandent d'inclure dès le départ, dans la planification et dans l'information du patient, une solution alternative : par exemple une dent provisoire sans contact au lieu d'une mise en charge, ou une attente de la cicatrisation avant de fixer la prothèse.</p>"""),
 ],
 gloss=[
- ("Mise en charge", "Moment où une dent, provisoire ou définitive, est fixée sur l'implant."),
+ ("Mise en esthétique immédiate", "Pose dans la semaine d'une dent provisoire qui ne touche pas les dents opposées ; on parle aussi de restauration immédiate."),
+ ("Mise en charge immédiate", "Pose dans la semaine d'une prothèse en contact avec les dents opposées, qui sert à mâcher."),
+ ("Occlusion", "Contact entre les dents du haut et celles du bas lorsque la bouche se ferme."),
  ("Stabilité primaire", "Stabilité de l'implant dans l'os au moment même de sa pose."),
- ("Ostéo-intégration", "Liaison directe entre l'os et la surface de l'implant, qui se construit pendant la cicatrisation."),
- ("Dent provisoire", "Dent temporaire portée pendant la cicatrisation, avant la dent définitive."),
+ ("Bridge complet sur implants", "Prothèse fixe qui remplace toutes les dents d'une mâchoire, vissée sur plusieurs implants."),
 ],
 ask=[
- "Une mise en charge immédiate est-elle envisageable dans mon cas ?",
- "Que se passera-t-il si l'implant n'est pas assez stable le jour de la pose ?",
- "Quelles précautions devrai-je prendre avec la dent provisoire ?",
+ "Dans mon cas, s'agit-il d'une mise en esthétique ou d'une mise en charge immédiate ?",
+ "Que se passera-t-il si un implant n'est pas assez stable le jour de la pose ?",
+ "Quelles précautions devrai-je prendre pour manger pendant la cicatrisation ?",
 ],
 faq=[
- ("Peut-on avoir une dent fixe le jour même de la pose de l'implant ?",
-  "Dans certaines situations, oui : c'est la mise en charge immédiate, réalisée dans la semaine qui suit la pose. Elle suppose des conditions précises, dont un implant stable dès sa pose."),
+ ("Quelle différence entre mise en esthétique et mise en charge immédiates ?",
+  "Dans les deux cas, une prothèse provisoire est fixée dans la semaine qui suit la pose. En mise en esthétique immédiate, elle ne touche pas les dents opposées et ne sert pas à mâcher ; en mise en charge immédiate, elle est en contact avec elles et sert à mâcher."),
+ ("Peut-on avoir une dent provisoire le jour de la pose d'un implant unitaire ?",
+  "Dans certaines situations, oui, avec une dent provisoire maintenue hors contact. Le consensus de l'ITI pose des conditions, dont un implant stable, et appelle à la prudence lorsque l'esthétique est très exigeante."),
+ ("Peut-on avoir toutes ses dents fixes dès la pose des implants ?",
+  "Pour une mâchoire entièrement édentée, un bridge provisoire fixe d'un seul tenant, vissé sur plusieurs implants, peut être mis en charge immédiatement lorsque les conditions sont réunies. C'est un traitement complexe, qui demande une sélection rigoureuse des cas."),
  ("Est-ce aussi fiable qu'une attente de plusieurs mois ?",
-  "La revue Cochrane ne montre pas de différence nette d'échec la première année entre mise en charge immédiate et conventionnelle, mais elle juge la preuve de très faible qualité."),
- ("Pourquoi n'est-ce pas proposé à tout le monde ?",
-  "Selon le consensus de l'ITI, des facteurs liés au patient, un manque de stabilité de l'implant ou la nécessité d'augmenter le volume d'os peuvent empêcher d'obtenir le résultat prévu."),
- ("Les patients sont-ils plus satisfaits avec une mise en charge immédiate ?",
-  "Les quelques études disponibles ne montrent pas de différence, du point de vue du patient, entre une dent provisoire posée immédiatement et une mise en charge conventionnelle."),
+  "Les consensus de l'ITI rapportent des résultats comparables lorsque les conditions sont réunies. La revue Cochrane ne montre pas de différence nette d'échec la première année, mais juge la preuve de très faible qualité."),
 ],
 claims_more=[
- ("Échelle des délais : reprend les définitions de l'ITI.","ITI_2018_LOAD","Définitions"),
- ("Tableau : stabilité (Cochrane) ; conditions locales, besoin d'augmentation, solution alternative (ITI).","ESPOSITO_LOAD_2013","Page Cochrane, conclusions"),
- ("FAQ : reprend le corps de l'article.","ITI_2018_PROM","Énoncé de consensus 1"),
+ ("Cartes : reprennent les définitions de l'ITI 2018 et la précision du Dr Darmon.","ITI_2018_LOAD","Définitions"),
+ ("Tableau dent unitaire : reprend le consensus ITI 2013 sur les implants unitaires.","ITI_2013_UNIT","Énoncé et recommandations"),
+ ("Tableau bridge complet : reprend le consensus ITI 2013 sur les édentés complets et la recommandation ITI 2018 sur les solutions alternatives.","ITI_2013_EDENT","Énoncés et recommandations"),
+ ("FAQ : reprend le corps de l'article.","ESPOSITO_LOAD_2013","Page Cochrane"),
 ],
 )
 

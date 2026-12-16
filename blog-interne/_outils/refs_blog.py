@@ -178,4 +178,14 @@ REFS = {
         "Groupe de recherche et d'information sur les ostéoporoses (GRIO). Fiche « Problématiques bucco-dentaires » : traitements anti-ostéoporotiques et ostéonécrose de la mâchoire "
         "(modifiée le 8 juillet 2025).",
         "https://www.grio.org/fiches-du-grio-pdf.php?id=19", "OK (fiche lue le 14 décembre 2026)"),
+    "ITI_2013_UNIT": (
+        "Benic GI, Mir-Mari J, et al. Loading protocols for single-implant crowns: a systematic review and meta-analysis. "
+        "Énoncés de consensus « Loading Protocols for Single Implants in Partially Edentulous Patients », 5e conférence de consensus ITI (2013).",
+        "https://academy.iti.org/academy/consensus-database/consensus-statement/-/consensus/loading-protocols-for-single-implant-crowns/1311",
+        "OK (énoncés lus le 16 décembre 2026 ; fondation liée à un fabricant d'implants, à signaler)"),
+    "ITI_2013_EDENT": (
+        "Papaspyridakos P, Chen CJ, et al. Implant loading protocols for edentulous patients with fixed prostheses: a systematic review and meta-analysis. "
+        "Énoncés de consensus « Loading Protocols for Fixed Prostheses in Edentulous Jaws », 5e conférence de consensus ITI (2013).",
+        "https://academy.iti.org/academy/consensus-database/consensus-statement/-/consensus/loading-protocols-for-fixed-prostheses-in-edentulous-jaws/1313",
+        "OK (énoncés lus le 16 décembre 2026 ; même remarque sur l'ITI)"),
 }

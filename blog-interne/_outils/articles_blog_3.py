@@ -231,47 +231,55 @@ claims=[
 # ------------------------------------------------------------------ 19
 dict(
 slug="implant-et-dent-le-meme-jour-mise-en-charge-immediate",
-title="Implant et dent posés le même jour : ce que disent les études",
+title="Implant et dent le même jour : mise en esthétique ou mise en charge immédiate ?",
 cat="Implants",
 date="2027-03-15",
-lede="Poser l'implant et la dent provisoire le même jour, ou dans la semaine : c'est la « mise en charge immédiate ». Est-ce aussi fiable qu'une attente de plusieurs mois ? Ce que montrent la Cochrane et un consensus international.",
-card="Mise en charge immédiate, précoce ou conventionnelle : des résultats proches, à des conditions précises.",
+lede="Repartir avec une dent fixe le jour de la pose de l'implant recouvre deux situations différentes : la mise en esthétique immédiate, le plus souvent pour une dent unitaire, et la mise en charge immédiate, le plus souvent pour un bridge complet sur plusieurs implants. Ce que disent la Cochrane et les consensus internationaux.",
+card="Dent provisoire sans contact ou bridge qui sert à mâcher : deux protocoles différents, à des conditions précises.",
 key=[
- "Classiquement, on attend plus de deux mois avant de fixer la dent sur l'implant. La mise en charge immédiate la fixe dans la semaine.",
- "La revue Cochrane ne montre pas de différence nette d'échec entre mise en charge immédiate et conventionnelle la première année, mais la preuve est de très faible qualité.",
- "La mise en charge immédiate suppose des conditions précises, notamment un implant très stable dès sa pose.",
- "Ce choix se fait au cas par cas, avec des solutions de repli prévues dès le départ.",
+ "La mise en esthétique immédiate pose dans la semaine une dent provisoire qui ne touche pas les dents opposées : elle concerne surtout la dent unitaire.",
+ "La mise en charge immédiate pose dans la semaine une prothèse qui sert à mâcher : elle concerne surtout les bridges complets fixés sur plusieurs implants.",
+ "Dans les deux cas, les études rapportent des taux de survie des implants élevés, à condition que les implants soient très stables dès leur pose et que le cas s'y prête.",
+ "Ce choix se fait au cas par cas, avec une solution de repli prévue dès le départ.",
 ],
 sections=[
-("definitions","De quoi parle-t-on ?",
-'''<p>Après la pose d'un implant, l'os cicatrise autour de lui. La « mise en charge » désigne le moment où une dent (provisoire ou définitive) est fixée sur l'implant. Selon le consensus de l'International Team for Implantology (ITI) de 2018 :</p>
+("definitions","Deux protocoles à ne pas confondre",
+'''<p>Après la pose d'un implant, l'os cicatrise autour de lui. Le consensus de l'International Team for Implantology (ITI) de 2018 distingue ce que l'on fixe sur l'implant dans la semaine qui suit la pose :</p>
 <ul class="check-list">
-<li><strong>mise en charge immédiate</strong> : la dent est fixée dans la semaine qui suit la pose ;</li>
-<li><strong>mise en charge précoce</strong> : entre une semaine et deux mois après la pose ;</li>
-<li><strong>mise en charge conventionnelle</strong> : après plus de deux mois de cicatrisation.</li>
+<li><strong>mise en esthétique immédiate</strong> (restauration immédiate) : une dent provisoire est fixée, mais elle est maintenue hors de contact avec les dents de l'autre mâchoire. Elle rend le sourire, sans servir à mâcher ;</li>
+<li><strong>mise en charge immédiate</strong> : la prothèse est en contact avec les dents de l'autre mâchoire. Elle sert à mâcher dès la première semaine : on parle de mise en fonction occlusale.</li>
+</ul>
+<p>Le même consensus parle de mise en charge précoce entre une semaine et deux mois après la pose, et de mise en charge conventionnelle après plus de deux mois de cicatrisation.</p>
+<p>En pratique, la mise en esthétique immédiate concerne surtout le remplacement d'une dent unitaire, notamment à l'avant de la bouche. La mise en charge immédiate concerne surtout la mâchoire entièrement édentée, avec un bridge complet provisoire vissé le jour même sur plusieurs implants.</p>'''),
+("esthetique","La mise en esthétique immédiate : la dent unitaire",
+'''<p>Pour une dent unitaire, le consensus de l'ITI de 2013 conclut que les données comparatives sont solides pour la mise en charge immédiate comme pour la mise en charge conventionnelle, en ce qui concerne la survie de l'implant et la stabilité de l'os autour de lui. Il pose des conditions : une bonne stabilité de l'implant à la pose, l'absence de contre-indication générale ou locale, et un bénéfice attendu supérieur aux risques.</p>
+<p>À l'avant de la bouche, ce consensus juge les données sur la gencive insuffisantes pour recommander ces protocoles dans les situations où l'esthétique est très exigeante : ils doivent y être abordés avec prudence, par des praticiens expérimentés. Pour une molaire du haut, la mise en charge conventionnelle reste le protocole de choix.</p>
+<p>Lorsque l'implant est posé le jour même de l'extraction et qu'une dent provisoire y est fixée aussitôt, le consensus de 2018 rapporte un taux de survie moyen de 98 %. Il réserve cette option aux situations où elle apporte un avantage au patient, à un praticien expérimenté et à des conditions locales favorables : parois osseuses intactes, paroi osseuse côté lèvre d'au moins 1 mm, gencive épaisse, absence d'infection aiguë, implant stable.</p>'''),
+("fonction","La mise en charge immédiate : le bridge complet sur implants",
+'''<p>Pour une mâchoire entièrement édentée, le consensus de l'ITI de 2013 estime, avec un niveau de preuve élevé, qu'un bridge provisoire fixe d'un seul tenant, vissé sur plusieurs implants dès la pose, donne des résultats aussi prévisibles qu'une mise en charge précoce ou conventionnelle, à la mâchoire du bas comme à celle du haut. Dans les études, le nombre d'implants variait de 2 à 10 à la mâchoire du bas et de 4 à 12 à la mâchoire du haut.</p>
+<p>Ses avantages, selon ce consensus : des dents fixes dès les premiers jours, moins de gêne liée à une prothèse amovible provisoire, et un traitement plus court. Mais ce traitement est complexe et demande une sélection rigoureuse des cas :</p>
+<ul class="check-list">
+<li>la stabilité de chaque implant doit être vérifiée avant de le mettre en charge ;</li>
+<li>une augmentation osseuse ou un comblement du sinus réalisé en même temps est une contre-indication relative ;</li>
+<li>le nombre, la taille et la répartition des implants dépendent du projet de prothèse, de la forme de la mâchoire et du volume d'os.</li>
 </ul>'''),
 ("cochrane","Ce que montre la revue Cochrane",
-'''<p>Une revue Cochrane de 2013 a retenu 26 essais (1 217 participants, 2 120 implants) qui comparent ces délais.</p>
-<ul class="check-list">
-<li>Entre mise en charge immédiate et conventionnelle, elle ne montre pas de différence nette d'échec de la prothèse ou de l'implant la première année.</li>
-<li>La perte d'os autour de l'implant est très légèrement plus faible avec la mise en charge immédiate, d'une quantité qui n'est probablement pas importante sur le plan clinique.</li>
-<li>Entre mise en charge précoce et conventionnelle, les données sont insuffisantes pour conclure.</li>
-</ul>
-<p>Les auteurs jugent la preuve de très faible qualité et appellent les praticiens à la prudence. Ils considèrent qu'une forte stabilité de l'implant au moment de la pose est une condition préalable à une mise en charge immédiate ou précoce. La recherche des études date de 2012.</p>'''),
-("conditions","Des conditions précises",
-'''<p>Le consensus de l'ITI de 2018 souligne que plusieurs éléments peuvent empêcher d'obtenir le résultat prévu : des facteurs liés au patient, un manque de stabilité de l'implant à la pose, ou la nécessité d'augmenter le volume d'os. Lorsque l'implant est posé le jour même de l'extraction de la dent et mis en charge immédiatement, ce consensus réserve cette option aux situations où elle apporte un avantage au patient, à un praticien expérimenté, et à des conditions locales favorables : parois osseuses intactes, gencive épaisse, absence d'infection aiguë, implant stable.</p>
-<p>Il recommande aussi de prévoir dès la planification, et dans l'information du patient, des solutions de repli si la mise en charge immédiate n'est finalement pas possible.</p>'''),
-("patient","Et du point de vue du patient ?",
-'''<p>Selon un autre groupe du même consensus, les quelques études disponibles ne montrent pas de différence entre une dent provisoire posée immédiatement et une mise en charge conventionnelle du point de vue du patient : les deux peuvent donner des résultats satisfaisants.</p>'''),
+'''<p>Une revue Cochrane de 2013 a retenu 26 essais (1 217 participants, 2 120 implants), qui portent sur des dents unitaires comme sur des mâchoires entières. Entre mise en charge immédiate et conventionnelle, elle ne montre pas de différence nette d'échec de la prothèse ou de l'implant la première année. Les auteurs jugent toutefois la preuve de très faible qualité, appellent à la prudence, et considèrent qu'une forte stabilité de l'implant au moment de la pose est une condition préalable. La recherche des études date de 2012.</p>'''),
+("patient","Une solution de repli et le point de vue du patient",
+'''<p>Le consensus de l'ITI de 2018 rappelle que des facteurs liés au patient, un manque de stabilité de l'implant à la pose ou la nécessité d'augmenter le volume d'os peuvent empêcher d'obtenir le résultat prévu. Il recommande de prévoir, dès la planification et dans l'information du patient, une solution de repli.</p>
+<p>Du point de vue du patient, les quelques études disponibles chez des personnes partiellement édentées ne montrent pas de différence entre une dent provisoire posée immédiatement et une mise en charge conventionnelle : les deux peuvent donner des résultats satisfaisants.</p>'''),
 ],
-resume="Fixer une dent sur l'implant dans la semaine qui suit la pose donne, dans les études, des résultats proches d'une attente de plus de deux mois, mais la preuve est faible et cette option suppose des conditions précises, dont un implant stable dès sa pose. La décision se prend au cas par cas, avec une solution de repli prévue.",
-refs=["ESPOSITO_LOAD_2013","ITI_2018_LOAD","ITI_2018_PROM"],
+resume="Une dent provisoire posée sans contact avec les dents opposées (mise en esthétique immédiate, surtout pour une dent unitaire) et une prothèse qui sert à mâcher dès la première semaine (mise en charge immédiate, surtout pour un bridge complet sur plusieurs implants) sont deux protocoles différents. Les deux donnent de bons résultats dans les études lorsque les conditions sont réunies, notamment des implants stables dès leur pose ; la décision se prend au cas par cas, avec une solution de repli prévue.",
+refs=["ITI_2018_LOAD","ITI_2013_UNIT","ITI_2013_EDENT","ESPOSITO_LOAD_2013","ITI_2018_PROM"],
 related=["implant-dentaire-le-parcours-evalue-par-la-has","manque-d-os-avant-un-implant-la-greffe-osseuse","prothese-sur-implant-vissee-ou-scellee"],
 claims=[
- ("Définitions : mise en charge immédiate dans la semaine, précoce d'une semaine à deux mois, conventionnelle après plus de deux mois.","ITI_2018_LOAD","Définitions (base de consensus ITI ; fondation liée à un fabricant d'implants : à signaler au relecteur)"),
- ("26 essais, 1 217 participants, 2 120 implants ; immédiate vs conventionnelle : pas de différence nette d'échec de prothèse (RR 1,90 ; IC 0,67 à 5,34) ni d'implant (RR 1,50 ; IC 0,60 à 3,77) la première année ; perte osseuse -0,10 mm, probablement non importante ; précoce vs conventionnelle : données insuffisantes ; preuve de très faible qualité ; couple d'insertion élevé (au moins 35 Ncm) présenté comme prérequis ; recherche du 8 juin 2012.","ESPOSITO_LOAD_2013","Page Cochrane, résumé"),
- ("Énoncé 5 : facteurs liés au patient, manque de stabilité primaire, besoin d'augmentation osseuse peuvent empêcher le résultat prévu ; recommandations : solutions alternatives dans la planification et le consentement ; extraction-implantation et mise en charge immédiates seulement avec avantage pour le patient, expérience élevée et conditions (parois intactes, paroi vestibulaire d'au moins 1 mm, tissus épais, pas d'infection aiguë, stabilité primaire, couple de 25 à 40 Ncm et/ou ISQ supérieur à 70, observance). Les seuils de couple diffèrent de ceux de la Cochrane : ils ne sont pas repris dans l'article.","ITI_2018_LOAD","Énoncés de consensus et recommandations cliniques"),
- ("Point de vue du patient : pas de différence entre provisoire immédiat et mise en charge conventionnelle (un essai randomisé et deux essais contrôlés).","ITI_2018_PROM","Énoncé de consensus 1"),
+ ("Définitions : restauration immédiate = prothèse hors occlusion dans la semaine ; mise en charge immédiate = prothèse en occlusion dans la semaine ; précoce d'une semaine à deux mois ; conventionnelle après plus de deux mois.","ITI_2018_LOAD","Définitions (base de consensus ITI ; fondation liée à un fabricant d'implants : à signaler au relecteur)"),
+ ("Correspondance pratique : mise en esthétique immédiate surtout pour la dent unitaire ; mise en charge immédiate surtout pour les bridges complets sur plusieurs implants.","ITI_2013_EDENT","Précision apportée par le Dr Darmon le 16 décembre 2026 ; cohérente avec les consensus ITI 2013 (unitaire, édenté complet)"),
+ ("Dent unitaire : preuve comparative élevée pour la mise en charge immédiate et conventionnelle (survie, os marginal) ; conditions : stabilité primaire, absence de contre-indication, bénéfice supérieur au risque ; secteur esthétique exigeant : données sur les tissus mous insuffisantes, prudence et expérience ; molaire maxillaire : mise en charge conventionnelle de choix.","ITI_2013_UNIT","Énoncé de consensus et recommandations"),
+ ("Extraction-implantation et restauration immédiate (1A) : survie moyenne 98 % ; réservée aux avantages pour le patient, à une expérience élevée et à des conditions locales (parois intactes, paroi vestibulaire d'au moins 1 mm, tissus épais, pas d'infection aiguë, stabilité primaire). Les seuils de couple diffèrent entre ITI et Cochrane : non repris dans l'article.","ITI_2018_LOAD","Énoncés CS2, CS5 et recommandations cliniques"),
+ ("Édenté complet : preuve élevée que la mise en charge immédiate avec prothèse provisoire fixe monobloc est aussi prévisible que précoce ou conventionnelle (mandibule et maxillaire) ; 2 à 10 implants à la mandibule, 4 à 12 au maxillaire ; avantages : fonction fixe immédiate, moins de gêne qu'une prothèse amovible provisoire, traitement plus court ; traitement complexe ; stabilité primaire à confirmer implant par implant ; chirurgie simultanée (augmentation, sinus) = contre-indication relative ; nombre et répartition selon le plan prothétique, l'arcade et le volume osseux.","ITI_2013_EDENT","Énoncés de consensus et recommandations (ITI CC 2013)"),
+ ("26 essais, 1 217 participants, 2 120 implants (unitaires à édentés complets) ; pas de différence nette d'échec la première année (prothèse RR 1,90 ; implant RR 1,50) ; preuve de très faible qualité ; stabilité élevée prérequise ; recherche du 8 juin 2012.","ESPOSITO_LOAD_2013","Page Cochrane, résumé"),
+ ("Point de vue du patient (partiellement édenté) : pas de différence entre provisoire immédiat et mise en charge conventionnelle.","ITI_2018_PROM","Énoncé de consensus 1"),
 ],
 ),
 # ------------------------------------------------------------------ 20
