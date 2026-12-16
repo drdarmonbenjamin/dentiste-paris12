@@ -40,7 +40,7 @@ sections=[
 <li>Aucune concentration de chlorhexidine ne s'est montrée plus efficace qu'une autre.</li>
 </ul>'''),
 ("conseil","En pratique",
-'''<p>Un bain de bouche antiseptique se choisit sur conseil du chirurgien-dentiste, pour une situation et une durée données. Si vos gencives saignent, l'important est d'en chercher la cause : voir l'article « Gencives qui saignent : comprendre la gingivite ».</p>'''),
+'''<p>Un bain de bouche antiseptique se choisit sur conseil du chirurgien-dentiste, pour une situation et une durée données. Un bain de bouche ne remplace ni le brossage, ni l'examen qui permet de comprendre pourquoi des gencives saignent : voir l'article « Gencives qui saignent : comprendre la gingivite ».</p>'''),
 ],
 resume="Le brossage des dents et entre les dents reste la base. Un bain de bouche antiseptique peut compléter ce brossage dans certains cas, sur conseil du praticien : la chlorhexidine réduit nettement la plaque, mais elle colore les dents et s'utilise pour une durée limitée.",
 refs=["S3_2020","S3_2020_FIG","JAMES_2017"],
@@ -99,12 +99,12 @@ slug="tabac-et-gencives-pourquoi-arreter",
 title="Tabac et gencives : pourquoi arrêter change le traitement",
 cat="Santé générale",
 date="2027-02-22",
-lede="Le tabac est l'un des principaux facteurs de risque de la parodontite. Bonne nouvelle : les études montrent que l'arrêt fait baisser ce risque, et les recommandations font de l'aide à l'arrêt une partie du traitement.",
+lede="Le tabac est un facteur de risque reconnu de la parodontite. Les études disponibles montrent que l'arrêt fait baisser ce risque, et les recommandations font de l'aide à l'arrêt une partie du traitement.",
 card="Le tabac augmente le risque de parodontite ; l'arrêt le ramène à celui des non-fumeurs.",
 key=[
  "Fumer augmente le risque d'apparition et d'aggravation de la parodontite.",
- "Chez les anciens fumeurs, ce risque devient comparable à celui des personnes qui n'ont jamais fumé.",
- "Arrêter de fumer améliore aussi les résultats du traitement des gencives.",
+ "Dans les quelques études disponibles, le risque des anciens fumeurs devient comparable à celui des personnes qui n'ont jamais fumé.",
+ "Arrêter de fumer améliore aussi, modestement, les résultats du traitement des gencives.",
  "L'aide à l'arrêt du tabac est recommandée dès le début du traitement de la parodontite et pendant le suivi. Votre chirurgien-dentiste peut vous prescrire des substituts nicotiniques.",
 ],
 sections=[
@@ -115,9 +115,9 @@ sections=[
 <ul class="check-list">
 <li>le risque de parodontite des <strong>anciens fumeurs</strong> n'est pas différent de celui des personnes qui n'ont jamais fumé ;</li>
 <li>celui des <strong>fumeurs</strong> est environ 1,8 fois plus élevé que celui des non-fumeurs ;</li>
-<li>chez les patients traités pour une parodontite, l'arrêt du tabac améliore les résultats du traitement non chirurgical.</li>
+<li>chez les patients traités pour une parodontite, ceux qui arrêtent de fumer obtiennent des résultats un peu meilleurs : les poches autour des dents diminuent d'environ 0,3 mm de plus que chez ceux qui continuent.</li>
 </ul>
-<p>Les auteurs soulignent que peu d'études existent sur ce sujet, et recommandent d'intégrer l'aide à l'arrêt du tabac au traitement des gencives.</p>'''),
+<p>Les auteurs soulignent que ces résultats reposent sur peu d'études, avec un suivi court (un à deux ans), et recommandent d'intégrer l'aide à l'arrêt du tabac au traitement des gencives.</p>'''),
 ("traitement","Une partie du traitement, pas un conseil en plus",
 '''<p>Les recommandations européennes de 2020 recommandent l'aide à l'arrêt du tabac dès la première étape du traitement de la parodontite, puis pendant les soins de soutien. Elles en attendent une amélioration des résultats du traitement et de la stabilité des gencives.</p>
 <p>Pour les implants, les données sur le tabac sont moins tranchées que pour la plaque, mais la recommandation européenne de 2023 recommande, là aussi, l'aide à l'arrêt.</p>'''),
@@ -132,7 +132,7 @@ refs=["LEITE_2018","LEITE_2019","S3_2020","S3_PERI_2023","BERG_2018","TIS_TRAITE
 related=["parodontite-comprendre-la-maladie-des-gencives","traiter-une-parodontite-les-quatre-etapes","peut-on-poser-un-implant-apres-une-parodontite"],
 claims=[
  ("28 études incluses, 14 méta-analysées ; le tabac augmente le risque de parodontite de 85 % (RR 1,85 ; IC 95 % 1,5 à 2,2) ; effet défavorable sur l'incidence et la progression.","LEITE_2018","Résumé"),
- ("Six études ; anciens fumeurs vs non-fumeurs : RR 0,97 (non significatif) ; fumeurs vs non-fumeurs : RR 1,82 ; l'arrêt réduit le risque d'apparition et de progression et améliore les résultats du traitement non chirurgical ; peu d'études ; interventions d'arrêt à intégrer au traitement.","LEITE_2019","Résumé"),
+ ("Six études, suivi de 12 à 24 mois ; anciens fumeurs vs non-fumeurs : RR 0,97 (non significatif) ; fumeurs vs non-fumeurs : RR 1,82 ; l'arrêt réduit le risque d'apparition et de progression ; traitement non chirurgical : réduction supplémentaire de profondeur de poche de 0,32 mm (IC 0,07 à 0,52) chez ceux qui arrêtent ; peu d'études ; interventions d'arrêt à intégrer au traitement.","LEITE_2019","Résumé"),
  ("Aide à l'arrêt du tabac recommandée à l'étape 1 (R1.6, grade A, six études prospectives) et en soins de soutien (R4.18, grade A) ; justification : amélioration des résultats et de la stabilité.","S3_2020","R1.6 et R4.18 (texte intégral, PMC)"),
  ("Implants : données sur le tabac moins tranchées pour la péri-implantite.","BERG_2018","Facteurs de risque"),
  ("Implants : aide à l'arrêt du tabac recommandée (R5.7, grade A, preuve très faible).","S3_PERI_2023","R5.7"),
@@ -158,7 +158,7 @@ sections=[
 '''<p>Selon un rapport de la Fédération européenne de parodontologie, la gingivite de grossesse touche, selon les études récentes, de 38 % à près de 94 % des femmes enceintes. Il s'agit d'une inflammation des gencives liée à la plaque, modifiée par la grossesse : les hormones, notamment la progestérone et les œstrogènes, y jouent un rôle. Elle peut apparaître ou s'aggraver même lorsque la plaque est peu abondante.</p>
 <p>L'inflammation augmente au fil de la grossesse, avec un pic le plus souvent au troisième trimestre. Environ trois mois après l'accouchement, elle revient en général au niveau du premier trimestre, sans atteinte durable des tissus qui soutiennent les dents.</p>'''),
 ("epulis","L'épulis de grossesse",
-'''<p>Plus rarement (de 0,2 % à 9,6 % des femmes enceintes selon les études), une petite boule rouge violacée apparaît sur la gencive, le plus souvent entre deux dents. Elle saigne facilement. Elle apparaît en général au deuxième trimestre et grossit jusqu'à l'accouchement. Lorsqu'elle ne gêne ni pour manger ni sur le plan esthétique, elle n'est pas retirée pendant la grossesse : elle peut régresser d'elle-même après l'accouchement, et elle peut récidiver si on l'enlève.</p>'''),
+'''<p>Plus rarement (de 0,2 % à 9,6 % des femmes enceintes selon les études), une petite boule rouge violacée apparaît sur la gencive, le plus souvent entre deux dents. Elle saigne facilement. Elle apparaît en général au deuxième trimestre et grossit jusqu'à l'accouchement. Lorsqu'elle ne gêne ni pour manger ni sur le plan esthétique, elle n'est en général pas retirée pendant la grossesse : elle peut régresser d'elle-même après l'accouchement, et elle peut récidiver si on l'enlève.</p>'''),
 ("bebe","Gencives et déroulement de la grossesse",
 '''<p>Des études ont observé une association entre la parodontite de la mère et certaines complications : naissance prématurée, petit poids de naissance, pré-éclampsie. Selon le consensus européen et américain de 2013, ces associations sont modestes et varient selon les populations étudiées et la façon de mesurer la maladie.</p>
 <p>Une revue Cochrane de 2017 a rassemblé 15 essais (7 161 participantes). Comparé à l'absence de traitement, le traitement des gencives pendant la grossesse :</p>
@@ -193,12 +193,12 @@ key=[
  "Un implant a besoin d'un volume d'os suffisant pour être stable.",
  "Plusieurs techniques permettent d'augmenter ce volume, mais les études ne permettent pas de dire laquelle est la meilleure.",
  "Dans certaines situations, des implants plus courts sont une alternative étudiée, avec moins de complications.",
- "Pour une greffe osseuse ou une élévation du sinus, la HAS recommande une antibioprophylaxie.",
+ "Le choix se discute au cas par cas, selon le volume d'os disponible et votre situation.",
 ],
 sections=[
 ("pourquoi","Pourquoi l'os peut manquer",
 '''<p>Un implant est fixé dans l'os de la mâchoire, et il a besoin d'un volume d'os suffisant pour être stable. Après la perte d'une dent, ce volume peut être insuffisant en largeur ou en hauteur. À l'arrière de la mâchoire du haut, la cavité naturelle du sinus peut aussi limiter la hauteur d'os disponible.</p>
-<p>Dans son évaluation de 2024, la HAS mentionne, dans la phase de traitement, d'éventuels aménagements autour de l'implant : l'augmentation du volume d'os en fait partie lorsque la situation l'exige.</p>'''),
+<p>Dans son évaluation de 2024, la HAS mentionne, dans la phase de traitement, d'éventuels aménagements autour de l'implant. Une augmentation du volume d'os peut en faire partie.</p>'''),
 ("greffe","Augmenter l'os en largeur ou en hauteur",
 '''<p>Une revue Cochrane a comparé les techniques d'augmentation osseuse dans 13 essais. Ses conclusions :</p>
 <ul class="check-list">
@@ -207,9 +207,9 @@ sections=[
 <li>sur une mâchoire du bas résorbée, des implants courts semblent plus efficaces et entraînent moins de complications qu'une greffe en hauteur suivie d'implants classiques ;</li>
 <li>certains substituts osseux pourraient causer moins de complications et de douleurs que l'os prélevé sur le patient.</li>
 </ul>
-<p>Ces conclusions reposent sur peu d'essais et peu de patients, souvent avec un risque de biais élevé. La recherche des études date de 2009 : c'est une revue ancienne.</p>'''),
+<p>Ces conclusions reposent sur peu d'essais et peu de patients, souvent avec un risque de biais élevé. La recherche des études date de 2009 : c'est une revue ancienne, et les techniques ont évolué depuis.</p>'''),
 ("sinus","Le comblement du sinus",
-'''<p>Une seconde revue Cochrane, mise à jour en 2014, a étudié le comblement du sinus (ou « sinus lift ») dans 18 essais (650 participants).</p>
+'''<p>Une seconde revue Cochrane, mise à jour en 2014, a étudié l'élévation du plancher du sinus, aussi appelée comblement du sinus ou « sinus lift », dans 18 essais (650 participants).</p>
 <ul class="check-list">
 <li>Lorsque la hauteur d'os restante est de 4 à 9 mm, les données ne permettent pas de dire si le comblement du sinus donne de meilleurs ou de moins bons résultats que des implants courts (5 à 8,5 mm).</li>
 <li>Les complications sont plus fréquentes avec le comblement du sinus : sinusite, infection, saignement, et, lorsque l'os est prélevé sur le patient, des atteintes liées au site de prélèvement.</li>
@@ -254,6 +254,7 @@ sections=[
 ("esthetique","La mise en esthétique immédiate : la dent unitaire",
 '''<p>Pour une dent unitaire, le consensus de l'ITI de 2013 conclut que les données comparatives sont solides pour la mise en charge immédiate comme pour la mise en charge conventionnelle, en ce qui concerne la survie de l'implant et la stabilité de l'os autour de lui. Il pose des conditions : une bonne stabilité de l'implant à la pose, l'absence de contre-indication générale ou locale, et un bénéfice attendu supérieur aux risques.</p>
 <p>À l'avant de la bouche, ce consensus juge les données sur la gencive insuffisantes pour recommander ces protocoles dans les situations où l'esthétique est très exigeante : ils doivent y être abordés avec prudence, par des praticiens expérimentés. Pour une molaire du haut, la mise en charge conventionnelle reste le protocole de choix.</p>
+<p>Ce consensus ne distingue pas toujours la dent provisoire hors contact de la mise en charge en occlusion. Pour une dent unitaire, la dent provisoire est en pratique le plus souvent maintenue hors contact : c'est la mise en esthétique immédiate.</p>
 <p>Lorsque l'implant est posé le jour même de l'extraction et qu'une dent provisoire y est fixée aussitôt, le consensus de 2018 rapporte un taux de survie moyen de 98 %. Il réserve cette option aux situations où elle apporte un avantage au patient, à un praticien expérimenté et à des conditions locales favorables : parois osseuses intactes, paroi osseuse côté lèvre d'au moins 1 mm, gencive épaisse, absence d'infection aiguë, implant stable.</p>'''),
 ("fonction","La mise en charge immédiate : le bridge complet sur implants",
 '''<p>Pour une mâchoire entièrement édentée, le consensus de l'ITI de 2013 estime, avec un niveau de preuve élevé, qu'un bridge provisoire fixe d'un seul tenant, vissé sur plusieurs implants dès la pose, donne des résultats aussi prévisibles qu'une mise en charge précoce ou conventionnelle, à la mâchoire du bas comme à celle du haut. Dans les études, le nombre d'implants variait de 2 à 10 à la mâchoire du bas et de 4 à 12 à la mâchoire du haut.</p>
@@ -298,7 +299,7 @@ key=[
 ],
 sections=[
 ("onm","Qu'est-ce que l'ostéonécrose de la mâchoire ?",
-'''<p>Selon la société américaine de chirurgie orale et maxillo-faciale (AAOMS), on parle d'ostéonécrose de la mâchoire liée à un médicament lorsque de l'os reste exposé dans la bouche pendant plus de huit semaines chez une personne traitée, actuellement ou par le passé, par certains médicaments (dont les médicaments qui freinent la destruction de l'os), en l'absence de radiothérapie ou de métastase au niveau des mâchoires.</p>
+'''<p>Selon la société américaine de chirurgie orale et maxillo-faciale (AAOMS), on parle d'ostéonécrose de la mâchoire liée à un médicament lorsque de l'os reste exposé dans la bouche, ou accessible par une petite ouverture de la gencive, pendant plus de huit semaines chez une personne traitée, actuellement ou par le passé, par certains médicaments (dont les médicaments qui freinent la destruction de l'os), en l'absence de radiothérapie ou de métastase au niveau des mâchoires.</p>
 <p>Le geste le plus souvent en cause est l'extraction d'une dent. Une maladie des gencives ou une infection au bout d'une racine sont aussi des facteurs de risque reconnus.</p>'''),
 ("risque","Un risque très faible à doses d'ostéoporose",
 '''<p>Les estimations de l'AAOMS (2022) chez les personnes traitées pour une ostéoporose :</p>
@@ -312,7 +313,7 @@ sections=[
 '''<p>Selon la fiche du Groupe de recherche et d'information sur les ostéoporoses (GRIO), un traitement aux doses de l'ostéoporose ne contre-indique pas les soins dentaires, et les extractions et les implants restent possibles, avec une bonne hygiène et des précautions décidées par le praticien. Aux doses utilisées contre le cancer, la pose d'implants est contre-indiquée.</p>
 <p>L'AAOMS reconnaît que les données sur les implants chez les personnes traitées pour une ostéoporose sont peu solides et parfois contradictoires. Si un implant est posé, elle recommande d'informer le patient du faible risque d'ostéonécrose et du risque d'échec de l'implant, puis de prévoir un suivi régulier à long terme.</p>'''),
 ("arreter","Faut-il arrêter son traitement ?",
-'''<p>Pas de vous-même. Le GRIO estime qu'il n'y a pas d'intérêt à arrêter le traitement de l'ostéoporose pour une extraction ou un implant. L'AAOMS n'a pas trouvé de consensus sur l'intérêt d'une pause du traitement. Pour le dénosumab, les deux sources indiquent que l'intervention peut être programmée 3 à 4 mois après la dernière injection, et le traitement repris 6 à 8 semaines après la chirurgie : cette organisation se décide entre votre médecin et votre chirurgien-dentiste.</p>
+'''<p>Pas de vous-même. Le GRIO estime qu'il n'y a pas d'intérêt à arrêter le traitement de l'ostéoporose pour une extraction ou un implant. L'AAOMS n'a pas trouvé de consensus sur l'intérêt d'une pause du traitement. Pour le dénosumab, les deux sources indiquent que l'intervention peut être programmée en tenant compte de la date des injections. Cette organisation se décide entre votre médecin et votre chirurgien-dentiste : ne décalez pas une injection de vous-même.</p>
 <p>La HAS rappelle aussi de toujours signaler ces traitements au chirurgien-dentiste, car ils peuvent modifier la conduite à tenir.</p>'''),
 ],
 resume="Les traitements de l'ostéoporose exposent à un risque très faible d'ostéonécrose de la mâchoire. Ils ne contre-indiquent pas les soins dentaires, et un implant reste possible avec des précautions et une information spécifique. L'essentiel : signaler son traitement, ne pas l'arrêter de soi-même, et consulter en cas de douleur, de dent qui bouge ou de saignement des gencives.",
